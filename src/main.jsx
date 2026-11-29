@@ -171,19 +171,19 @@ function Home() {
             <h2 id="collaboration-title">Hoe kunnen we samenwerken?</h2>
             <div className="collaboration-grid">
                 <article>
-                    <h3>Advies</h3>
-                    <p>Hoe maak je registreren en inloggen eenvoudiger én veiliger voor je klanten? Ik denk mee over je CIAM-vraagstuk, geef een second opinion op je architectuur of spar regelmatig met je team. Je krijgt onafhankelijk advies, inzicht in de afwegingen en concrete stappen waarmee je verder kunt.</p>
-                    <TextLink href="#kennismaken">Meer over advies</TextLink>
+                    <h3>Kort en krachtig</h3>
+                    <p>Wil je snel inzicht in je CIAM-vraagstuk? In een workshop brengen we samen met je team de uitdagingen en mogelijke oplossingen in kaart. Of kies voor een quickscan van je huidige inrichting: wat werkt goed, waar zitten risico’s en wat kan beter? Je krijgt concrete aanbevelingen en heldere vervolgstappen waarmee je verder kunt.</p>
+                    <TextLink href="#kennismaken">Bespreek een workshop of quickscan</TextLink>
                 </article>
                 <article>
-                    <h3>Projectbasis</h3>
-                    <p>Wil je een klantportaal aansluiten, je CIAM-platform vernieuwen of een migratie voorbereiden? Met mijn aanpak ‘CIAM in 4 stappen’ vertaal ik je businessdoelen naar een passende architectuur en een uitvoerbaar plan. We spreken vooraf af wat ik oplever. Waar nodig bouw ik mee, in kleine, beheersbare stappen.</p>
-                    <TextLink href="#kennismaken">Meer over projecten</TextLink>
+                    <h3>Fixed price</h3>
+                    <p>Wil je van een CIAM-vraagstuk naar een uitvoerbaar plan? Ik analyseer de huidige situatie en bepaal samen met jou en je team de gewenste situatie: wat moet CIAM opleveren en hoe richten we dat in? Dat vertalen we naar een concreet plan met keuzes, prioriteiten en stappen. We spreken vooraf af wat ik oplever, tegen een vaste prijs.</p>
+                    <TextLink href="#kennismaken">Bespreek jouw analyse en plan</TextLink>
                 </article>
                 <article>
-                    <h3>Interim</h3>
-                    <p>Heeft je team tijdelijk een ervaren CIAM-expert nodig? Als architect of inhoudelijke sparringspartner werk ik mee aan de keuzes én de uitvoering. Ik verbind de doelen van de business met wat er technisch nodig is en draag mijn kennis over, zodat je team daarna zelfstandig verder kan.</p>
-                    <TextLink href="#kennismaken">Meer over interim</TextLink>
+                    <h3>Interim of urenbundel</h3>
+                    <p>Heeft je team tijdelijk een ervaren CIAM-expert nodig? Als architect of inhoudelijke sparringspartner werk ik mee aan de keuzes én de uitvoering, op interimbasis of met een urenbundel. Ik verbind de doelen van de business met wat er technisch nodig is en draag mijn kennis over, zodat je team daarna zelfstandig verder kan.</p>
+                    <TextLink href="#kennismaken">Meer over interim of een urenbundel</TextLink>
                 </article>
             </div>
         </section>
