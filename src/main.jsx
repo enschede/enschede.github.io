@@ -5,7 +5,6 @@ import './style.css';
 import ContactBlock from './components/ContactBlock';
 import ReactionsBlock from './components/ReactionsBlock';
 import firstStory from './articles/architectuur-voor-selfservice-portalen.json';
-import secondStory from './articles/drie-stappen-voor-2fa.json';
 import smallStartStory from './articles/klein-beginnen.json';
 import twoFactorHowStory from './articles/2fa-hoe-dan.json';
 
@@ -31,7 +30,7 @@ function Header() {
                 onClick={() => setOpen(!open)}>{open ? 'Sluiten ×' : 'Menu ☰'}</button>
         <nav id="navigation" className={open ? 'open' : ''} aria-label="Hoofdnavigatie" onClick={() => setOpen(false)}>
             <a href={homeLink('ciam')}>Over CIAM</a><a
-            aria-current={page === '2fa-hoe-dan' ? 'page' : undefined} href="./2fa-hoe-dan.html">2FA voor jouw klanten, hoe dan</a><a
+            aria-current={page === '2fa-hoe-dan' ? 'page' : undefined} href="./2fa-hoe-dan.html">{twoFactorHowStory.title}</a><a
             aria-current={page === 'blog' ? 'page' : undefined} href="./blog.html">Blogjes</a><a
             aria-current={page === 'mijn-verhaal' ? 'page' : undefined} href="./mijn-verhaal.html">Mijn verhaal</a><a
             className="button nav-contact" href={homeLink('kennismaken')}>Kennismaken</a></nav>
@@ -165,7 +164,6 @@ function Home() {
                 <TextLink href="./blog.html">Naar het blog</TextLink></div>
             <StoryCard story={twoFactorHowStory} href="./2fa-hoe-dan.html" category="Praktische gids" photo="twoFactorHow"/>
         <StoryCard/>
-        <StoryCard story={secondStory} href="./drie-stappen-voor-2fa.html" category="Praktische gids" photo="twoFactor"/>
         <StoryCard story={smallStartStory} href="./klein-beginnen.html" category="Aanpak" photo="smallStart"/></section>
         <section className="section collaboration" id="samenwerken" aria-labelledby="collaboration-title">
             <h2 id="collaboration-title">Hoe kunnen we samenwerken?</h2>
@@ -218,9 +216,37 @@ function Blog() {
         <p className="intro">Ideeën, observaties en blogjes over CIAM, architectuur en de waarde voor je organisatie.</p>
         <StoryCard story={twoFactorHowStory} href="./2fa-hoe-dan.html" category="Praktische gids" photo="twoFactorHow"/>
         <StoryCard/>
-        <StoryCard story={secondStory} href="./drie-stappen-voor-2fa.html" category="Praktische gids" photo="twoFactor"/>
         <StoryCard story={smallStartStory} href="./klein-beginnen.html" category="Aanpak" photo="smallStart"/>
     </div>;
+}
+
+function ArticleText({text}) {
+    if (typeof text === 'string') return text;
+    return text.map((part, index) => {
+        if (typeof part === 'string') return part;
+        if (part.type === 'strong') return <strong key={index}>{part.text}</strong>;
+        if (part.type === 'em') return <em key={index}>{part.text}</em>;
+        if (part.type === 'link') return <a className="text-link" href={part.href} key={index}>{part.text}</a>;
+        if (part.type === 'break') return <br key={index}/>;
+        return null;
+    });
+}
+
+function ArticleImage({image}) {
+    return <figure className="whitepaper-figure">
+        <a href={image.src} target="_blank" rel="noopener noreferrer" aria-label={`${image.caption} op volledige grootte bekijken (nieuw tabblad)`}>
+            <img src={image.src} alt={image.alt} width={image.width} height={image.height} loading="lazy"/>
+        </a>
+        <figcaption>{image.caption} · Klik om te vergroten</figcaption>
+    </figure>;
+}
+
+function ArticleListItem({item}) {
+    if (typeof item === 'string') return item;
+    return <>
+        {item.paragraphs.map((text, index) => <p key={index}><ArticleText text={text}/></p>)}
+        {item.image && <ArticleImage image={item.image}/>}
+    </>;
 }
 
 function ArticlePage({story, category = 'Whitepaper'}) {
@@ -240,17 +266,12 @@ function ArticlePage({story, category = 'Whitepaper'}) {
                 {story.blocks.map((block, index) => {
                     if (block.type === 'h2') return <h2 id={block.id} key={index}>{block.text}</h2>;
                     if (block.type === 'h3') return <h3 key={index}>{block.text}</h3>;
-                    if (block.type === 'image') return <figure className="whitepaper-figure" key={index}>
-                        <a href={block.src} target="_blank" rel="noopener noreferrer" aria-label={`${block.caption} op volledige grootte bekijken (nieuw tabblad)`}>
-                            <img src={block.src} alt={block.alt} width={block.width} height={block.height} loading="lazy"/>
-                        </a>
-                        <figcaption>{block.caption} · Klik om te vergroten</figcaption>
-                    </figure>;
+                    if (block.type === 'image') return <ArticleImage image={block} key={index}/>;
                     if (block.type === 'code') return <pre key={index} tabIndex={0} aria-label="Codevoorbeeld"><code>{block.text}</code></pre>;
                     if (block.type === 'references') return <ul className="whitepaper-references" key={index}>{block.items.map(item => <li key={item.href}><a href={item.href} target="_blank" rel="noopener noreferrer" aria-label={`${item.text} (opent in een nieuw tabblad)`}>{item.text}</a></li>)}</ul>;
-                    if (block.type === 'ordered-list') return <ol key={index}>{block.items.map((item, i) => <li key={i}>{item}</li>)}</ol>;
-                    if (block.type === 'list') return <ul key={index}>{block.items.map((item, i) => <li key={i}>{item}</li>)}</ul>;
-                    return <p className={block.type === 'callout' ? 'whitepaper-callout' : undefined} key={index}>{block.text}</p>;
+                    if (block.type === 'ordered-list') return <ol key={index}>{block.items.map((item, i) => <li key={i}><ArticleListItem item={item}/></li>)}</ol>;
+                    if (block.type === 'list') return <ul key={index}>{block.items.map((item, i) => <li key={i}><ArticleListItem item={item}/></li>)}</ul>;
+                    return <p className={block.type === 'callout' ? 'whitepaper-callout' : undefined} key={index}><ArticleText text={block.text}/></p>;
                 })}
                 <div className="whitepaper-end"><h2>Sparren over jouw architectuur?</h2>
                     <a className="button" href={homeLink('kennismaken')}>Plan een kennismaking <Arrow/></a>
@@ -321,16 +342,15 @@ function App() {
     }, []);
 
     return <><a className="skip-link" href="#inhoud">Direct naar inhoud</a><Header/>
-        <main id="inhoud">{page === '2fa-hoe-dan' ? <ArticlePage story={twoFactorHowStory} category="Praktische gids"/> : page === 'klein-beginnen' ? <ArticlePage story={smallStartStory} category="Aanpak"/> : page === 'drie-stappen-voor-2fa' ? <ArticlePage story={secondStory} category="Praktische gids"/> : page === 'eerste-verhaal' ? <ArticlePage story={firstStory}/> : page === 'blog' ? <Blog/> : page === 'mijn-verhaal' ? <MyStory/> : page === 'longread' ?
+        <main id="inhoud">{page === '2fa-hoe-dan' ? <ArticlePage story={twoFactorHowStory} category="Praktische gids"/> : page === 'klein-beginnen' ? <ArticlePage story={smallStartStory} category="Aanpak"/> : page === 'eerste-verhaal' ? <ArticlePage story={firstStory}/> : page === 'blog' ? <Blog/> : page === 'mijn-verhaal' ? <MyStory/> : page === 'longread' ?
             <Longread/> : <Home/>}</main>
-        {!isHome && !['2fa-hoe-dan', 'eerste-verhaal', 'drie-stappen-voor-2fa', 'klein-beginnen'].includes(page) && <footer><a className="brand" href="./index.html">{profile.name}.</a><p>Met aandacht gemaakt.
+        {!isHome && !['2fa-hoe-dan', 'eerste-verhaal', 'klein-beginnen'].includes(page) && <footer><a className="brand" href="./index.html">{profile.name}.</a><p>Met aandacht gemaakt.
             © {new Date().getFullYear()}</p><a href="#inhoud">Terug naar boven ↑</a></footer>}</>
 }
 
 document.title = `${({
     '2fa-hoe-dan': twoFactorHowStory.title,
     'eerste-verhaal': firstStory.title,
-    'drie-stappen-voor-2fa': secondStory.title,
     'klein-beginnen': smallStartStory.title,
     blog: 'Blogjes',
     'mijn-verhaal': 'Mijn verhaal',

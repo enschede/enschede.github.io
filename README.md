@@ -51,9 +51,11 @@ De oude URL `cv.html` verwijst door naar `mijn-verhaal.html`, zodat bestaande li
 
 `src/components/ReactionsBlock.jsx` bevat de uitnodiging om te reageren. Vul `profile.contactFormUrl` in `src/content.js` in om de knop naar het formulier te laten verwijzen. Zolang de URL leeg is, verwijst “Neem contact op” naar het contactblok op dezelfde pagina.
 
-Het tweede verhaal staat op `drie-stappen-voor-2fa.html`. Bewerk de tekst in `src/articles/drie-stappen-voor-2fa.json`, met dezelfde structuur als `architectuur-voor-selfservice-portalen.json`: titel, introductie, leestijd, inhoudsopgave en tekstblokken. Beide verhalen delen dezelfde artikelopmaak, reactie- en contactblokken.
+De oude versie van het 2FA-verhaal en de bijbehorende HTML-pagina zijn verwijderd. Op de homepage en het blogoverzicht staat alleen de vernieuwde versie op `2fa-hoe-dan.html`.
 
 Het verhaal “Zo begin je een CIAM-project zonder vast te lopen” staat op `klein-beginnen.html`. Bewerk de tekst in `src/articles/klein-beginnen.json`.
+
+Het verhaal “3 stappen om 2FA in te schakelen” staat op `2fa-hoe-dan.html`. Bewerk de tekst in `src/articles/2fa-hoe-dan.json`. Deze artikeldata ondersteunt ook vetgedrukte en cursieve tekst, links, regeleinden en meerdere alinea’s binnen een opsomming. Het oorspronkelijke Markdown-bestand is na de import verwijderd.
 
 ## Google Tag Manager
 

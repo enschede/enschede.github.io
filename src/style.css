@@ -288,6 +288,8 @@ footer p, footer > a:last-child { font-size: 11px; color: #bbb; }
 .whitepaper-body p, .whitepaper-body li { font-size: 16px; line-height: 1.9; color: #444; }
 .whitepaper-body ul { padding-left: 24px; }
 .whitepaper-body li { margin-bottom: 8px; }
+.whitepaper-body li > p { margin-bottom: 12px; }
+.whitepaper-body li > p:last-child { margin-bottom: 0; }
 .whitepaper-body pre { max-width: 100%; overflow-x: auto; background: #202020; color: #f5f5f5; padding: 24px; line-height: 1.7; font-size: 13px; }
 .whitepaper-callout { padding: 20px 24px; border-left: 3px solid #333; background: #f3f3f3; }
 .whitepaper-end { border-top: 1px solid #ddd; margin-top: 48px; }
@@ -322,8 +324,9 @@ footer p, footer > a:last-child { font-size: 11px; color: #bbb; }
 }
 
 .whitepaper-figure { margin: 32px 0; }
+.whitepaper-body li > .whitepaper-figure { max-width: 420px; }
 .whitepaper-figure a { display: block; cursor: zoom-in; }
-.whitepaper-figure img { width: 100%; height: auto; object-fit: contain; filter: none; }
+.whitepaper-figure img { width: auto; max-width: 100%; height: auto; object-fit: contain; filter: none; }
 .whitepaper-figure figcaption { margin-top: 12px; font-size: 12px; line-height: 1.7; color: #626262; }
 
 .whitepaper-references a { text-decoration: underline; text-underline-offset: 3px; }

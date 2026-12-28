@@ -1,173 +1,425 @@
 {
-  "title": "2FA voor jouw klanten, hoe dan?",
-  "intro": "Je wilt 2FA regelen. Maar hoe doe je dat zonder dat klanten afhaken of je klantenservice overloopt?",
-  "readingMinutes": 11,
+  "title": "3 stappen om 2FA in te schakelen",
+  "intro": "Een praktische gids voor zzp’ers en kleine ondernemers om hun gegevens én de continuïteit van hun bedrijf te beschermen.",
+  "readingMinutes": 13,
   "toc": [
     {
-      "text": "Wat kan iemand met een gestolen klantaccount",
-      "id": "wat-kan-iemand-met-een-gestolen-klantaccount"
+      "text": "Stap 1 – Breng je accounts en de risico’s in kaart",
+      "id": "stap-1-breng-je-accounts-en-de-risicos-in-kaart"
     },
     {
-      "text": "Twee factoren betekenen niet automatisch twee keer gedoe",
-      "id": "twee-factoren-betekenen-niet-automatisch-twee-keer-gedoe"
+      "text": "Stap 2 – Kies hoe je je accounts wilt beveiligen",
+      "id": "stap-2-kies-hoe-je-je-accounts-wilt-beveiligen"
     },
     {
-      "text": "Begin bij het moment waarop bescherming nodig is",
-      "id": "begin-bij-het-moment-waarop-bescherming-nodig-is"
+      "text": "Stap 3 – Zorg dat je zelf niet buitengesloten raakt",
+      "id": "stap-3-zorg-dat-je-zelf-niet-buitengesloten-raakt"
     },
     {
-      "text": "Welke methode past bij jouw klanten",
-      "id": "welke-methode-past-bij-jouw-klanten"
+      "text": "Alles bij elkaar",
+      "id": "alles-bij-elkaar"
     },
     {
-      "text": "Ontwerp ook de dag waarop de klant zijn telefoon kwijt is",
-      "id": "ontwerp-ook-de-dag-waarop-de-klant-zijn-telefoon-kwijt-is"
+      "text": "Bied jij zelf digitale diensten aan je klanten aan?",
+      "id": "bied-jij-zelf-digitale-diensten-aan-je-klanten-aan"
     },
     {
-      "text": "Welke bescherming past bij het risico",
-      "id": "welke-bescherming-past-bij-het-risico"
-    },
-    {
-      "text": "Maak van de zorg een uitvoerbare eerste oplevering",
-      "id": "maak-van-de-zorg-een-uitvoerbare-eerste-oplevering"
-    },
-    {
-      "text": "Wanneer is het echt klaar",
-      "id": "wanneer-is-het-echt-klaar"
-    },
-    {
-      "text": "Waar je als product owner morgen mee kunt beginnen",
-      "id": "waar-je-als-product-owner-morgen-mee-kunt-beginnen"
-    },
-    {
-      "text": "Technische bronnen",
-      "id": "technische-bronnen"
+      "text": "Over de auteur",
+      "id": "over-de-auteur"
     }
   ],
   "blocks": [
     {
       "type": "paragraph",
-      "text": "Weer een datalek. Of een site die preventief uit de lucht gaat. Je leest het en denkt aan je eigen portal. Klanten bekijken er hun gegevens, geven wijzigingen door en nemen diensten af. Een gebruikersnaam en een wachtwoord. Meer zit er bij jou nog niet tussen."
+      "text": "Als zzp’er of kleine ondernemer ben je van alle markten thuis. Je doet je acquisitie, je administratie, je marketing en natuurlijk het werk waarvoor je klanten je betalen."
     },
     {
       "type": "paragraph",
-      "text": "Dat moet beter. Dat weet je ook wel. Maar je backlog zit vol en er zijn altijd andere zaken die óók gisteren af moesten zijn. En dan moet je nog kiezen. Sms? Een authenticator-app? Passkeys? Je wilt klanten beschermen, maar ze moeten wel gewoon kunnen inloggen."
+      "text": "En je bent ook nog eens je eigen IT-afdeling."
     },
     {
       "type": "paragraph",
-      "text": "Als product owner hoef je die techniek niet zelf te ontwerpen. Maar iemand moet wel de keuzes maken en zorgen dat er iets gebeurt. Anders staat ‘2FA invoeren’ over een halfjaar nog steeds op de backlog. Met een hogere prioriteit, dat dan weer wel."
+      "text": "Daar sta je waarschijnlijk niet dagelijks bij stil. Totdat iemand toegang krijgt tot je mailbox, je boekhouding of de vertrouwelijke gegevens van je klanten."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar draai het ook eens om. Wat gebeurt er met je bedrijf als je zelf geen toegang meer hebt tot je mailbox? Als je niet meer bij je documenten kunt, geen facturen meer kunt versturen of geen bestellingen meer kunt verwerken?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoeveel dagen kun je dan nog doorwerken?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Als ondernemer ben je verantwoordelijk voor zowel de vertrouwelijkheid van je gegevens als de continuïteit van je bedrijfsvoering. En die twee hebben meer met elkaar te maken dan je misschien denkt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Op radio en televisie hoor je steeds vaker verhalen van mensen van wie de accounts zijn gehackt. Het advies is steevast hetzelfde. Zorg dat je 2FA inschakelt op je internetaccounts."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat is makkelijk gezegd. Maar waar begin je? Welke accounts moet je beveiligen? Welke vorm van 2FA kies je? En hoe voorkom je dat je jezelf buitensluit als je bijvoorbeeld je telefoon kwijtraakt?"
+    },
+    {
+      "type": "paragraph",
+      "text": "In deze gids neem ik je in drie praktische stappen mee. Zodat je het anderen knap lastig maakt om bij je gegevens te komen en je er zelf bij kunt blijven."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ook als het een keer misgaat."
     },
     {
       "type": "h2",
-      "text": "Wat kan iemand met een gestolen klantaccount",
-      "id": "wat-kan-iemand-met-een-gestolen-klantaccount"
+      "text": "Stap 1 – Breng je accounts en de risico’s in kaart",
+      "id": "stap-1-breng-je-accounts-en-de-risicos-in-kaart"
     },
     {
       "type": "paragraph",
-      "text": "Je hoeft zelf geen wachtwoorden te lekken om er last van te krijgen. Klanten gebruiken soms dezelfde gebruikersnaam en hetzelfde wachtwoord op meerdere websites. Lekt die combinatie daar, dan probeert een aanvaller het bij jou. Vaak geautomatiseerd, met hele lijsten tegelijk. Dat heet een credential stuffing attack. Werkt zo’n combinatie, dan komt de aanvaller gewoon via je inlogscherm binnen."
+      "text": "Je hebt waarschijnlijk veel meer internetaccounts dan je denkt. Bij je bank, je boekhouder, je telecomprovider, je leveranciers en natuurlijk bij al die webwinkels waar je ooit iets besteld hebt."
     },
     {
       "type": "paragraph",
-      "text": "Heb je 2FA echt nodig? Kijk eens wat iemand met een gestolen klantaccount kan doen. Alleen een voorkeur aanpassen? Of ook facturen downloaden, een adres of rekeningnummer wijzigen en betaalde diensten bestellen? Het eerlijke antwoord: als je daar onrustig van wordt, is alleen een wachtwoord moeilijk te verdedigen."
+      "text": "Begin eens met het maken van een lijst van al die accounts. En bepaal vervolgens per account hoe groot het risico voor je onderneming is als iemand anders toegang krijgt tot dat account. Of als je er zelf geen toegang meer toe hebt."
     },
     {
       "type": "paragraph",
-      "text": "Dat maakt het gesprek concreet. Breng met security en je team in kaart welke gegevens en handelingen bescherming vragen. Kijk daarbij ook naar gekoppelde apps, andere portals en het accountbeheer. Een goed beveiligde voordeur helpt weinig als een andere ingang hetzelfde account met minder controle toegankelijk maakt."
+      "text": "Zelf maak ik daarbij onderscheid tussen drie risicocategorieën."
     },
     {
       "type": "paragraph",
-      "text": "Twee factor authenticatie kan het misbruik van een gestolen wachtwoord beperken. Het voorkomt niet ieder datalek. Een fout in de toegangsrechten of een kwetsbare API vraagt om andere maatregelen. Geef 2FA daarom een duidelijke plek binnen de beveiliging van je klantomgeving."
+      "text": [
+        {
+          "type": "strong",
+          "text": "Low risk"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Accounts waarbij de schade beperkt blijft als er iets misgaat. Denk aan een account bij een webwinkel waar je incidenteel iets bestelt of een abonnement op een online vakblad."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "strong",
+          "text": "Medium risk"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Accounts waarbij misbruik je geld kan kosten of je dagelijkse werkzaamheden tijdelijk kan verstoren. Denk aan accounts bij leveranciers waarvoor je relatief eenvoudig een alternatief hebt. Of aan diensten zoals een online afsprakenplanner of een abonnement op een grafisch ontwerpprogramma."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "strong",
+          "text": "High risk"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Bij deze categorie denk je waarschijnlijk als eerste aan je bankrekening, je beleggingen en je boekhouding. Terecht."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar heb je ook aan je e-mail gedacht?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ga eens na bij hoeveel diensten je met een druk op de knop ‘Wachtwoord vergeten’ een nieuw wachtwoord kunt aanvragen. En waar komt het linkje om je wachtwoord te wijzigen vervolgens terecht?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Precies. In je mailbox."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wie toegang heeft tot je mailbox, heeft daarmee mogelijk ook toegang tot een groot deel van je andere accounts."
+    },
+    {
+      "type": "paragraph",
+      "text": "En dan is er nog de continuïteit van je onderneming. Wat gebeurt er als je een week lang geen toegang hebt tot je e-mail, je klantenadministratie of de documenten die je in de cloud hebt opgeslagen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Vergeet ook je reputatie niet. Stel je eens voor dat iemand uit jouw naam frauduleuze facturen naar je klanten stuurt. Of onder jouw naam allerlei onzin op LinkedIn publiceert. Aan je reputatie heb je misschien wel twintig jaar gewerkt. Die kan in een middag behoorlijk beschadigd raken."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bij high risk kijk je daarom naar vier zaken:"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Financiële schade",
+        "Vertrouwelijkheid van gegevens",
+        "Continuïteit van je onderneming",
+        "Reputatieschade"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Denk daarbij aan de volgende accounts:"
+    },
+    {
+      "type": "list",
+      "items": [
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "E-mail"
+              },
+              " (zoals Microsoft 365, Gmail en Proton Mail)"
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Telecomprovider"
+              },
+              " (om simswaps te voorkomen)"
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Social media"
+              },
+              " (om reputatieschade te voorkomen)"
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Financiële dienstverlening"
+              },
+              " (zoals banken, brokers en verzekeraars)"
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Boekhouding"
+              }
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "CRM-systemen"
+              }
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Cloudopslag"
+              }
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Hosting en domeinregistratie"
+              },
+              " (om te voorkomen dat de routes naar je website en e-mail worden gekaapt)"
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Wachtwoordmanagers"
+              },
+              " (zoals 1Password, Bitwarden en Dashlane)"
+            ]
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Accounts bij je belangrijkste leveranciers"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Wat voor de ene ondernemer low risk is, kan voor de andere ondernemer high risk zijn. Voor een accountant is Instagram misschien aardig voor de naamsbekendheid. Voor een ondernemer die vrijwel al zijn klanten via Instagram binnenhaalt, kan het verlies van dat account desastreus zijn."
+    },
+    {
+      "type": "callout",
+      "text": [
+        {
+          "type": "strong",
+          "text": "Tip:"
+        },
+        " Schrijf deze lijst op papier en noteer per account de gebruikersnaam of het e-mailadres en de risicocategorie. Bewaar de lijst op een veilige plek. Wachtwoorden horen uiteraard niet op deze lijst thuis."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Begin straks met het beveiligen van je highriskaccounts. Daar valt de meeste winst te behalen."
     },
     {
       "type": "h2",
-      "text": "Twee factoren betekenen niet automatisch twee keer gedoe",
-      "id": "twee-factoren-betekenen-niet-automatisch-twee-keer-gedoe"
+      "text": "Stap 2 – Kies hoe je je accounts wilt beveiligen",
+      "id": "stap-2-kies-hoe-je-je-accounts-wilt-beveiligen"
     },
     {
       "type": "paragraph",
-      "text": "Bij twee factor authenticatie, meestal afgekort tot 2FA, gebruik je twee verschillende soorten bewijs. Bijvoorbeeld iets wat de klant weet, zoals een wachtwoord, en iets wat de klant bezit, zoals een telefoon met een authenticator-app. Echte consultants zullen het vaak MFA noemen: authenticatie met meerdere factoren. Zelf gebruik ik liever 2FA. Meer ‘straattaal’, zullen we maar zeggen."
+      "text": "Nu je weet welke accounts je hebt en welke risico’s je loopt, kun je bepalen hoe je ze wilt beveiligen."
     },
     {
       "type": "paragraph",
-      "text": "Twee wachtwoorden zijn dus geen twee factoren. En een veilige aanmelding hoeft niet te bestaan uit een wachtwoord plus een over te typen code. Met een passend ingerichte passkey kan de klant inloggen met een digitale sleutel die wordt vrijgegeven met een pincode of biometrie."
+      "text": "Zelf maak ik daarin onderscheid naar de risicocategorie die je in stap 1 hebt bepaald. Je kunt natuurlijk al je accounts zo zwaar mogelijk beveiligen. Maar je wilt het jezelf ook niet onnodig moeilijk maken."
     },
     {
       "type": "paragraph",
-      "text": "Voor jou is vooral relevant welke bescherming de methode biedt en hoe de klant die ervaart. Hoeveel stappen zijn nodig? Begrijpt de klant wat er gebeurt? Werkt het ook bij een nieuwe telefoon? En wat gebeurt er als het misgaat?"
-    },
-    {
-      "type": "h2",
-      "text": "Begin bij het moment waarop bescherming nodig is",
-      "id": "begin-bij-het-moment-waarop-bescherming-nodig-is"
+      "text": "Mijn advies is om de volgende uitgangspunten te hanteren."
     },
     {
       "type": "paragraph",
-      "text": "Moet een klant bij iedere aanmelding een extra controle doen? Of vraag je die controle bij bepaalde handelingen? Die keuze hoort bij het ontwerp van de klantreis."
+      "text": [
+        {
+          "type": "strong",
+          "text": "Low risk"
+        }
+      ]
     },
     {
       "type": "paragraph",
-      "text": "Je kunt bijvoorbeeld aanvullende authenticatie vragen voordat iemand een rekeningnummer wijzigt. Dat heet step up authenticatie. De controle hoort dan bij een herkenbaar moment: de klant wil iets doen waarvoor meer zekerheid nodig is."
+      "text": [
+        "Minimaal een sterk en uniek wachtwoord.",
+        {
+          "type": "break"
+        },
+        "Liever aangevuld met 2FA."
+      ]
     },
     {
       "type": "paragraph",
-      "text": "Maar kijk ook naar wat de klant daarvoor al kan zien. Als na de eerste aanmelding gevoelige documenten toegankelijk zijn, beschermt een extra controle bij een latere wijziging die documenten niet. Laat je team bovendien vaststellen hoe de controle technisch wordt afgedwongen, ook bij rechtstreekse verzoeken aan de achterliggende systemen."
+      "text": [
+        {
+          "type": "strong",
+          "text": "Medium risk"
+        }
+      ]
     },
     {
       "type": "paragraph",
-      "text": "Mijn vuistregel: alles wat vertrouwelijker is dan openbare kookrecepten verdient meer bescherming dan alleen een wachtwoord. Werk vervolgens met security uit wat dat voor jouw portal betekent. Welke gegevens bescherm je, welke handelingen en op welk moment?"
-    },
-    {
-      "type": "h2",
-      "text": "Welke methode past bij jouw klanten",
-      "id": "welke-methode-past-bij-jouw-klanten"
+      "text": [
+        "Minimaal een wachtwoord in combinatie met 2FA.",
+        {
+          "type": "break"
+        },
+        "Liever een passkey, opgeslagen in de wachtwoordmanager van je laptop of telefoon."
+      ]
     },
     {
       "type": "paragraph",
-      "text": "Welke methode kies je? Je klant wil vooral naar binnen. Die zit niet te wachten op jouw beveiligingsproject. Bied daarom een sterke voorkeursmethode en een bruikbaar alternatief voor klanten die daarmee niet uit de voeten kunnen. Klanten keuze geven is prima. Iedere denkbare methode aanbieden levert ook extra beheer, ondersteuning en aanvalsroutes op."
+      "text": [
+        {
+          "type": "strong",
+          "text": "High risk"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        "Minimaal een passkey, opgeslagen in de wachtwoordmanager van je laptop of telefoon.",
+        {
+          "type": "break"
+        },
+        "Liever een passkey op een fysieke beveiligingssleutel, zoals een YubiKey."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Nu heb je helaas niet altijd zelf de keuze. Je bent afhankelijk van de mogelijkheden die je dienstverlener aanbiedt. Zeker bij accounts in de categorie high risk zou ik daar bij de keuze van een nieuwe dienstverlener nadrukkelijk rekening mee houden."
     },
     {
       "type": "h3",
-      "text": "Een code per e mail"
+      "text": "Welke mogelijkheden heb je voor 2FA?"
     },
     {
       "type": "paragraph",
-      "text": "Een code per e-mail. Lekker makkelijk. Maar denk even mee. Je klant is zijn wachtwoord vergeten en krijgt een resetlink per e-mail. Een aanvaller die de mailbox heeft overgenomen, kan dus het wachtwoord wijzigen. En waar komt daarna jouw extra inlogcode binnen? Precies. In diezelfde mailbox."
+      "text": "Een wachtwoord alleen is tegenwoordig vaak onvoldoende. Met tweefactorauthenticatie (2FA) voeg je een tweede controle toe aan het inlogproces. Maar niet iedere methode biedt dezelfde bescherming."
     },
     {
-      "type": "paragraph",
-      "text": "Voor mij is e-mail daarom een no-go als voorkeursmethode voor een sterke tweede factor. Je wilt geen extra controle die bij een overgenomen mailbox meteen mee omvalt. Een e-mailadres bevestigen of een melding sturen is uiteraard een ander verhaal."
-    },
-    {
-      "type": "h3",
-      "text": "Een code per sms"
-    },
-    {
-      "type": "paragraph",
-      "text": "Sms heeft een groot voordeel: de klant hoeft geen aparte app te installeren. Het werkt ook op een oude Nokia. Maar een sms-code is geen wondermiddel. Er zijn verzendkosten, berichten komen soms te laat en een telefoonnummer kan worden overgenomen."
-    },
-    {
-      "type": "paragraph",
-      "text": "Ook is sms-OTP vatbaar voor een Adversary-in-the-Middle-aanval, afgekort AiTM. De aanvaller bouwt jouw inlogscherm na. De klant voert daar zijn wachtwoord en sms-code in. Terwijl de klant wacht op toegang, gebruikt de aanvaller die gegevens om op de echte site in te loggen. De extra controle wordt gewoon doorgegeven."
-    },
-    {
-      "type": "paragraph",
-      "text": "Vergezocht? Dit is geen theorie. Bij Odido kwam een medewerker volgens de politie op een nagebouwde inlogpagina terecht, na een telefoontje van iemand die zich voordeed als een IT-collega. De medewerker voerde zijn gebruikersnaam, wachtwoord én verificatiecode in. Daarmee kregen de criminelen toegang tot interne systemen. Het ging daar om een medewerkersaccount, maar het principe werkt ook bij klantaccounts."
-    },
-    {
-      "type": "paragraph",
-      "text": "Is sms daarmee een no-go? Voor mij niet. Het kan een laagdrempelig alternatief of een tussenstap zijn. Maar kies daar bewust voor. Voor welke klanten en handelingen accepteer je het? En hoe regel je het wijzigen van een telefoonnummer? Dat laatste is óók beveiliging."
-    },
-    {
-      "type": "h3",
-      "text": "Een authenticator app"
-    },
-    {
-      "type": "paragraph",
-      "text": "Bij een authenticator-app wordt de code niet verzonden, maar op de telefoon gegenereerd. Dat scheelt sms-kosten. De klant moet de app wel installeren, instellen en kunnen blijven gebruiken na een telefoonwissel."
-    },
-    {
-      "type": "paragraph",
-      "text": "En dan die zes cijfertjes. Telefoon erbij, app openen, code zoeken, terug naar je browser, overtypen. Je kunt er een hoop gedoe van maken. Of je helpt de klant met een goede inrichting en duidelijke uitleg. Test dat met echte klanten. Een developer die het ‘heel logisch’ vindt, is nog geen gebruikersonderzoek. En ook de codes uit een authenticator-app zijn vatbaar voor dezelfde Adversary-in-the-Middle-aanval. Dat de code in een app wordt gemaakt in plaats van per sms wordt verstuurd, voorkomt niet dat een aanvaller hem via een nep-inlogscherm afvangt en direct gebruikt."
+      "type": "list",
+      "items": [
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Sms-code"
+              }
+            ],
+            "Na het invoeren van je wachtwoord ontvang je een sms met een code die je moet overtypen. Eenvoudig in gebruik, maar kwetsbaar voor simswapping. Daarbij weet iemand je telecomprovider zover te krijgen dat jouw telefoonnummer wordt overgezet naar zijn simkaart. En dan ontvangt hij dus ook jouw inlogcodes."
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Code via e-mail"
+              }
+            ],
+            "Hier ben ik geen voorstander van. Bij veel diensten gebruik je namelijk hetzelfde e-mailadres om je wachtwoord te herstellen. Heeft iemand toegang tot je mailbox, dan kan hij mogelijk zowel je wachtwoord wijzigen als je inlogcode ontvangen."
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Authenticator-app"
+              }
+            ],
+            "Deze kennen we inmiddels bijna allemaal. Een app op je telefoon, zoals Microsoft Authenticator of Google Authenticator, die iedere dertig seconden een nieuwe code van zes cijfers genereert. Die moet je vervolgens overtypen om in te loggen.",
+            "Een prima beveiligingsmethode, al word ik zelf niet heel vrolijk van het steeds weer pakken van mijn telefoon en het overtypen van die cijfertjes. Bovendien ben je nog steeds kwetsbaar voor phishing.",
+            "En vergeet vooral niet een back-up van je authenticator-app te maken."
+          ]
+        }
+      ]
     },
     {
       "type": "h3",
@@ -175,141 +427,328 @@
     },
     {
       "type": "paragraph",
-      "text": "Kan dat niet makkelijker én veiliger? Zeker. Onthoud dit woord maar: passkeys. Geen wachtwoord onthouden, geen zes cijfertjes overtypen. De klant gebruikt een digitale sleutel die bij jouw website hoort. Met verplichte gebruikersverificatie via een pincode of biometrie combineer je bezit van de sleutel met een tweede factor."
+      "text": "Wat mij betreft de toekomst van het inloggen. Je hebt geen wachtwoord meer nodig en hoeft ook geen codes meer over te typen. Je logt in met bijvoorbeeld je vingerafdruk, gezichtsherkenning of de pincode van je telefoon of computer."
     },
     {
       "type": "paragraph",
-      "text": "Een passkey beschermt je wél tegen deze Adversary-in-the-Middle-aanval. De sleutel is gebonden aan de echte website en werkt niet op het nagemaakte inlogscherm van de aanvaller. Er is geen wachtwoord of losse code die de klant kan doorgeven. Het Nationaal Cyber Security Centrum (NCSC), het Nederlandse expertisecentrum dat organisaties helpt hun digitale veiligheid te versterken, adviseert passkeys waar dat mogelijk is."
+      "text": "Een belangrijk voordeel van passkeys is dat ze bestand zijn tegen phishing. Een passkey die je voor een bepaalde website hebt aangemaakt, werkt simpelweg niet op een nagemaakte website met een andere domeinnaam."
     },
     {
       "type": "paragraph",
-      "text": "Passkeys zijn geen verre toekomst waar je voorlopig niets mee kunt. Je kunt ze nu al meenemen in je ontwerp. Controleer wat jouw oplossing en de apparaten en browsers van je klanten ondersteunen. En werk registratie, gebruik op een ander apparaat en herstel uit. Alleen een vinkje aanzetten is nog geen complete klantreis."
-    },
-    {
-      "type": "h2",
-      "text": "Ontwerp ook de dag waarop de klant zijn telefoon kwijt is",
-      "id": "ontwerp-ook-de-dag-waarop-de-klant-zijn-telefoon-kwijt-is"
+      "text": "Veiliger én makkelijker. Die combinatie komen we in de IT niet zo vaak tegen."
     },
     {
       "type": "paragraph",
-      "text": "De demo werkt. Iedereen blij. En dan raakt je klant zijn telefoon kwijt. Dat scenario staat meestal niet in de demo, maar hoort wel bij jouw oplossing."
+      "text": "Ook bij passkeys heb je verschillende mogelijkheden."
     },
     {
-      "type": "paragraph",
-      "text": "Een klant krijgt een nieuwe telefoon. Een nummer vervalt. Een apparaat raakt kwijt. Iemand belt de klantenservice en zegt dringend toegang nodig te hebben."
-    },
-    {
-      "type": "paragraph",
-      "text": "Hoe stel je dan vast dat je met de juiste persoon te maken hebt? Welke alternatieve middelen zijn vooraf vastgelegd? Wie mag een middel verwijderen of vervangen? En welke melding ontvangt de klant?"
-    },
-    {
-      "type": "paragraph",
-      "text": "Als de klantenservice na een paar eenvoudig te achterhalen antwoorden de tweede factor uitschakelt, heb je een achterdeur gebouwd. De ketting is immers zo sterk als de zwakste schakel. Geef accountherstel daarom een eigen plek in ontwerp, backlog en acceptatie. Laat de klantenservice meedenken voordat de eerste klant vastloopt."
-    },
-    {
-      "type": "h2",
-      "text": "Welke bescherming past bij het risico",
-      "id": "welke-bescherming-past-bij-het-risico"
-    },
-    {
-      "type": "paragraph",
-      "text": "Wat je kiest, hangt ook af van wat een klant met het account kan doen. Kan die alleen content streamen, zonder toegang tot gevoelige gegevens of betaalde wijzigingen? Dan kan alleen een wachtwoord voldoende zijn. Je accepteert daarmee wel het risico dat iemand anders op kosten van de klant meekijkt."
-    },
-    {
-      "type": "paragraph",
-      "text": "Wil je de klant ook een abonnement laten aanzetten, opzeggen of wijzigen? Dan komt 2FA in beeld. Bijvoorbeeld als extra controle op dat moment. Zo bescherm je de handelingen die gevolgen hebben voor de klant, zonder bij iedere aflevering opnieuw een code te vragen."
-    },
-    {
-      "type": "paragraph",
-      "text": "Waarvoor kies je dan? Bij een grote B2C-klantgroep zal een combinatie van sms-OTP, een authenticator-app en passkeys vaak voldoen. Sms omdat het laagdrempelig is. Een authenticator-app voor klanten die daar prettig mee werken. En passkeys omdat die sterke bescherming tegen phishing combineren met eenvoudig inloggen."
-    },
-    {
-      "type": "paragraph",
-      "text": "Laat de klant kiezen binnen de grenzen van het risico dat je accepteert. Vraagt een handeling om phishingbestendige authenticatie, dan zijn sms en een authenticator-app met over te typen codes daarvoor niet voldoende. Keuzevrijheid is mooi, maar de gekozen methode moet wel de bescherming bieden die je hebt afgesproken."
-    },
-    {
-      "type": "h2",
-      "text": "Maak van de zorg een uitvoerbare eerste oplevering",
-      "id": "maak-van-de-zorg-een-uitvoerbare-eerste-oplevering"
-    },
-    {
-      "type": "paragraph",
-      "text": "Je hoeft niet te wachten tot iedere app en ieder uitzonderingsgeval tegelijk kan worden aangepakt. Je moet wel weten wat je eerste oplevering daadwerkelijk beschermt en welke risico’s nog blijven bestaan."
-    },
-    {
-      "type": "paragraph",
-      "text": "Een praktische aanpak bestaat uit vier stappen."
-    },
-    {
-      "type": "ordered-list",
+      "type": "list",
       "items": [
-        "Breng de huidige situatie in kaart. Welke portals en apps gebruiken het account? Wat kunnen klanten ermee? Hoe werken registratie, wachtwoordherstel en accountbeheer nu?",
-        "Maak keuzes met business en security. Bepaal wat bescherming nodig heeft, welke methode de voorkeur krijgt en welke alternatieven acceptabel zijn. Betrek ook de klantenservice en verantwoordelijken voor de klantreis.",
-        "Ontwerp de volledige route. Werk aanmelding, registratie van het middel, wijzigen, verlies en herstel uit. Onderzoek wat je huidige inlogoplossing ondersteunt en toets onzekerheden met een gerichte proef.",
-        "Start met een afgebakende invoering. Kies een beheersbare groep of klantreis, bereid communicatie en ondersteuning voor en spreek af wanneer je kunt uitbreiden. Een vrijwillige proef levert inzichten op, maar beschermt nog niet vanzelf de overige accounts."
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Passkeys in je wachtwoordmanager"
+              }
+            ],
+            "Je kunt een passkey opslaan in de wachtwoordmanager van je laptop of telefoon. Vaak worden deze passkeys automatisch gesynchroniseerd tussen je apparaten. Zo kun je een passkey die je op je laptop hebt aangemaakt ook op je telefoon gebruiken."
+          ]
+        },
+        {
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Passkeys op een YubiKey"
+              }
+            ],
+            "Een YubiKey is een kleine fysieke beveiligingssleutel die je via USB of NFC kunt gebruiken.",
+            "Het grote verschil met een passkey die je in je wachtwoordmanager bewaart, is dat de passkey op je YubiKey de sleutel nooit verlaat. Hij wordt niet gesynchroniseerd met andere apparaten of opgeslagen in de cloud.",
+            "Om in te loggen heb je de fysieke sleutel nodig.",
+            "Wat mij betreft de beste oplossing voor je highriskaccounts. Er zit wel een nadeel aan. Een YubiKey is niet gratis.",
+            [
+              "En koop er altijd twee. ",
+              {
+                "type": "strong",
+                "text": "Eén YubiKey is geen YubiKey."
+              }
+            ],
+            "Sommige aanbieders laten je zelfs niet toe om maar één beveiligingssleutel te registreren. Bij Apple ben je bijvoorbeeld verplicht om er minimaal twee te registreren als je je Apple Account met fysieke beveiligingssleutels wilt beschermen."
+          ],
+          "image": {
+            "src": "./images/decorations/5CNFC-5Ci-keychain-2-1-180x180-1.jpg",
+            "alt": "Twee YubiKeys en een sleutel aan een sleutelring.",
+            "caption": "YubiKeys aan een sleutelring",
+            "width": 180,
+            "height": 180
+          }
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "text": [
+        {
+          "type": "strong",
+          "text": "Tip:"
+        },
+        " Gebruik één YubiKey voor dagelijks gebruik en bewaar de tweede op een veilige plek, buitenshuis én buiten kantoor. Registreer beide sleutels afzonderlijk bij je accounts. Het laatste wat je wilt, is dat je bij een brand beide YubiKeys kwijtraakt."
       ]
     },
     {
       "type": "paragraph",
-      "text": "Dit levert meer op dan een backlogitem met de titel ‘2FA aanzetten’. Je team krijgt concrete keuzes en acceptatiecriteria. Jij kunt uitleggen wat er wordt opgeleverd en waarom."
+      "text": "Want je kunt je accounts nog zo goed beveiligen, als je vervolgens zelf niet meer kunt inloggen, heb je als ondernemer alsnog een probleem."
+    },
+    {
+      "type": "paragraph",
+      "text": "En daarmee komen we bij stap 3."
     },
     {
       "type": "h2",
-      "text": "Wanneer is het echt klaar",
-      "id": "wanneer-is-het-echt-klaar"
+      "text": "Stap 3 – Zorg dat je zelf niet buitengesloten raakt",
+      "id": "stap-3-zorg-dat-je-zelf-niet-buitengesloten-raakt"
     },
     {
       "type": "paragraph",
-      "text": "Een collega ontvangt een code en kan inloggen. Mooi. Maar daarmee ben je er niet. Klanten moeten hun middel kunnen instellen, kunnen blijven inloggen en veilig toegang kunnen herstellen. Ook de klanten die niet iedere week met nieuwe techniek spelen."
+      "text": "Zo, je hebt je accounts in kaart gebracht en de belangrijkste accounts voorzien van 2FA of een passkey. Goed bezig."
     },
     {
       "type": "paragraph",
-      "text": "Meet daarom hoeveel klanten de beoogde bescherming daadwerkelijk gebruiken, waar ze afhaken, hoeveel aanmeldingen mislukken en welke vragen bij de klantenservice binnenkomen. Controleer ook of de beschermde handelingen via alle relevante routes de afgesproken authenticatie vereisen."
+      "text": "En dan valt je telefoon in het water. Of wordt je laptop gestolen. Of je raakt je YubiKey kwijt."
     },
     {
       "type": "paragraph",
-      "text": "Spreek vooraf af wat je doet bij problemen. Een terugval naar alleen een wachtwoord kan de klant tijdelijk helpen, maar verandert ook de bescherming. Zo’n besluit vraagt dezelfde aandacht als de oorspronkelijke keuze."
-    },
-    {
-      "type": "h2",
-      "text": "Waar je als product owner morgen mee kunt beginnen",
-      "id": "waar-je-als-product-owner-morgen-mee-kunt-beginnen"
+      "text": "Hoe kom je dan weer bij je gegevens?"
     },
     {
       "type": "paragraph",
-      "text": "Je hoeft morgen geen expert te zijn in alle vormen van 2FA. Maar je kunt wel zorgen dat er beweging komt. Plan een gesprek met je tech lead, security en de klantenservice. Neem één concrete klantreis mee. Bijvoorbeeld het bekijken van facturen en wijzigen van betaalgegevens."
+      "text": "Dit is een onderdeel van het beveiligen van je accounts dat nogal eens vergeten wordt. En juist voor jou als ondernemer is dit belangrijk. We hadden het in de inleiding al over de continuïteit van je onderneming."
     },
     {
       "type": "paragraph",
-      "text": "Stel vast wat een aanvaller met dat account kan doen, welke controle nu ontbreekt en hoe een klant straks toegang houdt bij verlies van een telefoon. Daarmee heb je een vertrekpunt voor een besluit én voor werk dat je team kan oppakken."
+      "text": "Neem daarom bij het beveiligen van je accounts meteen de volgende maatregelen."
     },
     {
-      "type": "paragraph",
-      "text": "Staat ‘2FA invoeren’ bij jou ook al te lang op de backlog? Laten we kennismaken en samen kijken waar het vastloopt. Je krijgt hulp om keuzes te maken en ze te vertalen naar werk dat je team kan uitvoeren. Bel of stuur een bericht. Dan maken we de eerste stap concreet."
-    },
-    {
-      "type": "h2",
-      "text": "Technische bronnen",
-      "id": "technische-bronnen"
-    },
-    {
-      "type": "references",
+      "type": "list",
       "items": [
         {
-          "text": "NCSC — Kies je authenticatiemiddel op basis van het risico.",
-          "href": "https://www.ncsc.nl/multifactor-authenticatie/kies-je-authenticatiemiddel-op-basis-van-het-risico"
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Authenticator-app"
+              }
+            ],
+            "Zorg voor een back-up van je authenticator-app.",
+            "Zo kun je met Google Authenticator je accounts exporteren via een QR-code op het scherm van je telefoon. Met dezelfde app op een andere telefoon, bijvoorbeeld die van je partner, kun je deze QR-code scannen en je accounts importeren.",
+            "Daarmee heb je een back-up. Houd er wel rekening mee dat je partner dan ook jouw inlogcodes kan genereren.",
+            "Regel dit bij voorkeur voordat je telefoon in het water valt."
+          ]
         },
         {
-          "text": "NCSC — Aan de slag met passkeys.",
-          "href": "https://www.ncsc.nl/multifactor-authenticatie/aan-de-slag-met-passkeys"
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "Passkeys"
+              }
+            ],
+            "Bij veel diensten kun je meerdere passkeys registreren voor hetzelfde account. Maak daar gebruik van. Registreer bijvoorbeeld een passkey op je telefoon en een tweede op een YubiKey."
+          ]
         },
         {
-          "text": "NIST SP 800-63B-4 — Authenticators, met onder meer de beperkingen van e-mail en eenmalige codes.",
-          "href": "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/"
-        },
+          "paragraphs": [
+            [
+              {
+                "type": "strong",
+                "text": "YubiKeys"
+              }
+            ],
+            "Zoals ik bij stap 2 al aangaf, koop er twee. Registreer beide sleutels bij je accounts en bewaar de reservesleutel op een veilige plek, buitenshuis én buiten kantoor."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "En als je toch al je passkeys kwijt bent?"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        "Veel dienstverleners bieden de mogelijkheid om je account te herstellen. In het Engels noemen we dat ",
         {
-          "text": "Politie — Politie deelt stem van verdachte in onderzoek naar hack Odido, 7 september 2026.",
-          "href": "https://www.politie.nl/nieuws/2026/september/7/11-politie-deelt-stem-van-verdachte-in-onderzoek-naar-hack-odido.html"
+          "type": "em",
+          "text": "account recovery"
+        },
+        "."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Vaak kun je daarvoor een alternatief e-mailadres opgeven of een herstelcode per sms laten toesturen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Zelf ben ik daar geen voorstander van."
+    },
+    {
+      "type": "paragraph",
+      "text": "Je hebt net je uiterste best gedaan om je account met een passkey te beveiligen. Misschien heb je zelfs twee YubiKeys aangeschaft. En vervolgens kan iemand die toegang heeft tot je alternatieve mailbox of je telefoonnummer mogelijk alsnog je account overnemen."
+    },
+    {
+      "type": "paragraph",
+      "text": "De beveiliging van je account is zo sterk als de zwakste schakel. En dat is in dit geval de manier waarop je je account kunt herstellen."
+    },
+    {
+      "type": "h3",
+      "text": "Herstelzinnen en herstelcodes"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        "Kies daarom, als je dienstverlener die mogelijkheid biedt, liever voor een herstelzin (",
+        {
+          "type": "em",
+          "text": "recovery phrase"
+        },
+        ") of herstelcodes (",
+        {
+          "type": "em",
+          "text": "recovery codes"
+        },
+        ")."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Een herstelzin bestaat uit een reeks woorden die je in de juiste volgorde moet invoeren om je account te herstellen. Herstelcodes bestaan doorgaans uit een combinatie van letters en cijfers. Vaak krijg je er meerdere die je ieder één keer kunt gebruiken."
+    },
+    {
+      "type": "paragraph",
+      "text": "De mogelijkheden verschillen per dienstverlener. Soms kun je hiermee je wachtwoord herstellen, soms vervang je er de tweede inlogfactor mee."
+    },
+    {
+      "type": "paragraph",
+      "text": "Deze gegevens krijg je bij het instellen vaak maar één keer op je scherm te zien."
+    },
+    {
+      "type": "paragraph",
+      "text": "Print ze uit en bewaar ze op een veilige plek. En ja, gewoon op papier."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maak er geen screenshot van, mail ze niet naar jezelf en sla ze ook niet op in een documentje in de cloud. Dan ben je mogelijk weer terug bij af."
+    },
+    {
+      "type": "paragraph",
+      "text": "Controleer ook of je de herstelmogelijkheden via e-mail en sms kunt uitschakelen zodra je een betrouwbaar alternatief hebt ingericht en gecontroleerd."
+    },
+    {
+      "type": "callout",
+      "text": [
+        {
+          "type": "strong",
+          "text": "Tip:"
+        },
+        " Loop minimaal één keer per jaar je belangrijkste accounts na. Werkt je tweede YubiKey nog? Weet je waar je herstelcodes liggen? En zijn die nog geldig?"
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Het zou toch bijzonder vervelend zijn als je hackers met succes buiten de deur hebt weten te houden, maar zelf ook niet meer naar binnen kunt."
+    },
+    {
+      "type": "h2",
+      "text": "Alles bij elkaar",
+      "id": "alles-bij-elkaar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Met deze drie stappen maak je het hackers aanzienlijk moeilijker en verklein je de kans dat je onderneming stil komt te liggen doordat je zelf geen toegang meer hebt tot je accounts."
+    },
+    {
+      "type": "ordered-list",
+      "items": [
+        "Breng je accounts en de risico’s in kaart.",
+        "Kies hoe je je accounts wilt beveiligen.",
+        "Zorg dat je zelf niet buitengesloten raakt."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Je hoeft dit overigens niet allemaal in één middag te doen. Begin met je highriskaccounts. Pak daarna de rest aan."
+    },
+    {
+      "type": "paragraph",
+      "text": "En als je vandaag maar één account onder handen neemt, begin dan eens met je e-mail."
+    },
+    {
+      "type": "paragraph",
+      "text": "Oké, het is even wat werk. Maar je kunt er wel een stuk rustiger van slapen."
+    },
+    {
+      "type": "h2",
+      "text": "Bied jij zelf digitale diensten aan je klanten aan?",
+      "id": "bied-jij-zelf-digitale-diensten-aan-je-klanten-aan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dan zit je ineens aan de andere kant van de tafel."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alle keuzes die je zojuist voor jezelf hebt gemaakt, moeten jouw klanten ook kunnen maken. En daarbij zijn ze afhankelijk van de mogelijkheden die jij ze aanbiedt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Kunnen jouw klanten kiezen uit verschillende vormen van 2FA? Kunnen ze al inloggen met een passkey? Kunnen ze meerdere passkeys registreren? En hoe heb jij het herstel van hun accounts geregeld?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Veel organisaties bieden slechts één of enkele mogelijkheden aan. Met als gevolg dat klanten afhaken, de klantenservice overuren draait of accounts onvoldoende beschermd zijn."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dit is een van de onderwerpen waar ik me als CIAM-specialist dagelijks mee bezighoud. CIAM staat voor Customer Identity and Access Management. Oftewel, alles wat komt kijken bij het registreren en inloggen van je klanten en het beheren van hun toegang tot jouw digitale diensten."
+    },
+    {
+      "type": "paragraph",
+      "text": "Veilig én gebruiksvriendelijk. Ook voor jouw klanten."
+    },
+    {
+      "type": "h2",
+      "text": "Over de auteur",
+      "id": "over-de-auteur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mijn naam is Marc Enschede. Inmiddels ben ik 40 jaar actief in de IT en heb ik me gespecialiseerd in Customer Identity and Access Management (CIAM)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ik help organisaties bij het veilig en gebruiksvriendelijk inrichten van de registratie en het inloggen van hun klanten. Van de eerste strategische keuzes en het maken van een ontwerp tot en met de daadwerkelijke implementatie."
+    },
+    {
+      "type": "paragraph",
+      "text": "Mijn aanpak is pragmatisch, onafhankelijk en met een vleug humor."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wil je eens sparren over de beveiliging van klantaccounts of de keuzes rondom 2FA en passkeys binnen jouw organisatie?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bel, mail of app me. Of stuur me een DM via LinkedIn."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "link",
+          "text": "www.worldofciam.nl",
+          "href": "https://worldofciam.nl/"
         }
       ]
     }
