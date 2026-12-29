@@ -1,34 +1,38 @@
 {
   "title": "Veel voorkomende CIAM attacks",
   "intro": "Je hoeft niet gehackt te worden om een datalek te hebben",
-  "readingMinutes": 14,
+  "readingMinutes": 16,
   "toc": [
     {
-      "text": "1. Credential Stuffing",
+      "text": "1. User Enumeration",
+      "id": "user-enumeration"
+    },
+    {
+      "text": "2. Credential Stuffing",
       "id": "credential-stuffing"
     },
     {
-      "text": "2. Phishing en Social Engineering",
+      "text": "3. Phishing en Social Engineering",
       "id": "phishing-en-social-engineering"
     },
     {
-      "text": "3. Adversary in the Middle",
+      "text": "4. Adversary in the Middle",
       "id": "adversary-in-the-middle"
     },
     {
-      "text": "4. 2FA Fatigue",
+      "text": "5. 2FA Fatigue",
       "id": "2fa-fatigue"
     },
     {
-      "text": "5. Fake Account Creation",
+      "text": "6. Fake Account Creation",
       "id": "fake-account-creation"
     },
     {
-      "text": "6. Account Recovery Abuse",
+      "text": "7. Account Recovery Abuse",
       "id": "account-recovery-abuse"
     },
     {
-      "text": "7. Session Hijacking",
+      "text": "8. Session Hijacking",
       "id": "session-hijacking"
     },
     {
@@ -79,11 +83,156 @@
     },
     {
       "type": "paragraph",
-      "text": "In dit artikel neem ik je mee in zeven veelvoorkomende vormen van aanvallen. Wat proberen criminelen te bereiken, hoe werkt zo'n aanval en wat kun je er als Product Owner aan doen?"
+      "text": "In dit artikel neem ik je mee in acht veelvoorkomende vormen van aanvallen. Wat proberen criminelen te bereiken, hoe werkt zo'n aanval en wat kun je er als Product Owner aan doen?"
     },
     {
       "type": "h2",
-      "text": "1. Credential Stuffing",
+      "text": "1. User Enumeration",
+      "id": "user-enumeration"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "Bedankt voor de informatie. Nu weet ik dat je klant bent."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Je wilt inloggen op een website. Je vult je mailadres en wachtwoord in en krijgt de volgende melding."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "strong",
+          "text": "Dit mailadres is bij ons niet bekend."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Wel zo handig. Je hebt blijkbaar het verkeerde mailadres gebruikt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Je probeert het met een ander mailadres en krijgt nu de melding:"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "strong",
+          "text": "Het opgegeven wachtwoord is onjuist."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Aha. Nu weet je in ieder geval dat je het juiste mailadres hebt gebruikt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Heel klantvriendelijk."
+    },
+    {
+      "type": "paragraph",
+      "text": "Een crimineel is overigens net zo blij met deze informatie."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hij weet nu immers dat er bij jouw organisatie een account bestaat met dat mailadres. En dat is interessante informatie als hij van plan is om een van de andere aanvallen uit dit artikel uit te voeren."
+    },
+    {
+      "type": "paragraph",
+      "text": "We noemen dit User Enumeration, ook wel Account Enumeration. Het achterhalen welke gebruikersnamen of mailadressen bij een organisatie geregistreerd staan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat kan overigens ook via het registratieproces of de functionaliteit ‘Wachtwoord vergeten’."
+    },
+    {
+      "type": "paragraph",
+      "text": "En soms is alleen al de wetenschap dat iemand klant is bij een bepaalde organisatie interessante informatie."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat iemand een account heeft bij Albert Heijn zal weinig mensen verbazen. Maar hoe zit dat met een account bij Second Love? Of bij een kliniek voor verslavingszorg?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dan wordt het ineens een heel ander verhaal."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Je kunt beginnen met het aanpassen van je foutmeldingen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bijvoorbeeld:"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "strong",
+          "text": "De combinatie van mailadres en wachtwoord is onjuist."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Of bij het aanvragen van een nieuw wachtwoord:"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "strong",
+          "text": "Als dit mailadres bij ons bekend is, ontvang je een mail met instructies om je wachtwoord te wijzigen."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Daarmee geef je geen uitsluitsel over het bestaan van een account."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        "Overigens ben je er met het aanpassen van de teksten alleen nog niet. Ook verschillen in technische antwoorden en responstijden kunnen informatie prijsgeven over het bestaan van een account. ",
+        {
+          "type": "link",
+          "text": "OWASP Cheat Sheet Series",
+          "href": "https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html?trk=public_post_comment-text&utm_source=chatgpt.com"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Daarnaast kun je geautomatiseerde verzoeken herkennen en beperken."
+    },
+    {
+      "type": "paragraph",
+      "text": "En hier ontstaat meteen een interessant dilemma voor jou als Product Owner."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoeveel informatie wil je een klant geven om hem te helpen bij het inloggen? En hoeveel informatie geef je daarmee tegelijkertijd aan een crimineel?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Want die twee zitten naar precies hetzelfde scherm te kijken."
+    },
+    {
+      "type": "h2",
+      "text": "2. Credential Stuffing",
       "id": "credential-stuffing"
     },
     {
@@ -145,7 +294,7 @@
     },
     {
       "type": "h2",
-      "text": "2. Phishing en Social Engineering",
+      "text": "3. Phishing en Social Engineering",
       "id": "phishing-en-social-engineering"
     },
     {
@@ -211,7 +360,7 @@
     },
     {
       "type": "h2",
-      "text": "3. Adversary in the Middle",
+      "text": "4. Adversary in the Middle",
       "id": "adversary-in-the-middle"
     },
     {
@@ -281,7 +430,14 @@
     },
     {
       "type": "paragraph",
-      "text": "Bij passkeys is de authenticatie cryptografisch gekoppeld aan de website waarvoor de passkey is aangemaakt. Daarmee bieden ze bescherming tegen deze vorm van phishing."
+      "text": [
+        "Bij passkeys is de authenticatie cryptografisch gekoppeld aan de website waarvoor de passkey is aangemaakt. Daarmee bieden ze bescherming tegen deze vorm van phishing. ",
+        {
+          "type": "link",
+          "text": "pages.nist.gov",
+          "href": "https://pages.nist.gov/800-63-4/sp800-63b.html?trk=public_post_comment-text&utm_source=chatgpt.com"
+        }
+      ]
     },
     {
       "type": "paragraph",
@@ -293,7 +449,7 @@
     },
     {
       "type": "h2",
-      "text": "4. 2FA Fatigue",
+      "text": "5. 2FA Fatigue",
       "id": "2fa-fatigue"
     },
     {
@@ -371,7 +527,7 @@
     },
     {
       "type": "h2",
-      "text": "5. Fake Account Creation",
+      "text": "6. Fake Account Creation",
       "id": "fake-account-creation"
     },
     {
@@ -460,7 +616,7 @@
     },
     {
       "type": "h2",
-      "text": "6. Account Recovery Abuse",
+      "text": "7. Account Recovery Abuse",
       "id": "account-recovery-abuse"
     },
     {
@@ -538,7 +694,7 @@
     },
     {
       "type": "h2",
-      "text": "7. Session Hijacking",
+      "text": "8. Session Hijacking",
       "id": "session-hijacking"
     },
     {
@@ -629,7 +785,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ik heb deze bewust niet als achtste aanval opgenomen. Het is namelijk vaak het resultaat van een van de eerder beschreven aanvallen."
+      "text": "Ik heb deze bewust niet als negende aanval opgenomen. Het is namelijk vaak het resultaat van een van de eerder beschreven aanvallen."
     },
     {
       "type": "paragraph",
@@ -657,6 +813,10 @@
       "text": "Was het maar zo eenvoudig."
     },
     {
+      "type": "paragraph",
+      "text": "In onderstaande tabel heb ik de bescherming van traditionele 2FA, zoals sms, verificatiecodes en pushberichten, vergeleken met die van passkeys."
+    },
+    {
       "type": "table",
       "caption": "Bescherming door traditionele 2FA en passkeys",
       "headers": [
@@ -665,6 +825,11 @@
         "Passkeys"
       ],
       "rows": [
+        [
+          "User Enumeration",
+          "Nauwelijks bescherming",
+          "Afhankelijk van het inlogproces"
+        ],
         [
           "Credential Stuffing",
           "Goede bescherming tegen accountovername",
@@ -677,8 +842,8 @@
         ],
         [
           "Adversary in the Middle",
-          "Beperkte bescherming bij overdraagbare codes",
-          "Zeer goede bescherming tegen deze vorm van phishing"
+          "Beperkte bescherming",
+          "Zeer goede bescherming tegen deze aanval op het inlogproces"
         ],
         [
           "2FA Fatigue",
