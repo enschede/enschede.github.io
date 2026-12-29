@@ -284,6 +284,8 @@ footer p, footer > a:last-child { font-size: 11px; color: #bbb; }
 .whitepaper-body { min-width: 0; max-width: 760px; }
 .whitepaper-body h2 { font-size: clamp(24px, 2.5vw, 32px); margin: 52px 0 20px; scroll-margin-top: 110px; }
 .whitepaper-body > h2:first-child { margin-top: 0; }
+.heading-permalink { color: inherit; text-decoration: none; }
+.heading-permalink:hover { text-decoration: underline; text-underline-offset: .15em; }
 .whitepaper-body h3 { font-size: 20px; margin: 32px 0 14px; }
 .whitepaper-body p, .whitepaper-body li { font-size: 16px; line-height: 1.9; color: #444; }
 .whitepaper-body ul { padding-left: 24px; }

@@ -265,7 +265,7 @@ function ArticleTable({block}) {
     </div>;
 }
 
-function ArticlePage({story, category = 'Whitepaper'}) {
+function ArticlePage({story, category = 'Whitepaper', linkHeadings = false}) {
     return <><article className="subpage whitepaper">
         <a className="text-link" href="./blog.html">← Alle blogjes</a>
         <p className="eyebrow">{category} · Marc Enschede · {story.readingMinutes} min leestijd</p>
@@ -280,7 +280,11 @@ function ArticlePage({story, category = 'Whitepaper'}) {
             </aside>
             <div className="whitepaper-body">
                 {story.blocks.map((block, index) => {
-                    if (block.type === 'h2') return <h2 id={block.id} key={index}>{block.text}</h2>;
+                    if (block.type === 'h2') return <h2 id={block.id} key={index}>
+                        {linkHeadings ? <a className="heading-permalink" href={`#${block.id}`} title="Link naar dit onderdeel">
+                            {block.text}
+                        </a> : block.text}
+                    </h2>;
                     if (block.type === 'h3') return <h3 key={index}>{block.text}</h3>;
                     if (block.type === 'image') return <ArticleImage image={block} key={index}/>;
                     if (block.type === 'table') return <ArticleTable block={block} key={index}/>;
@@ -359,7 +363,7 @@ function App() {
     }, []);
 
     return <><a className="skip-link" href="#inhoud">Direct naar inhoud</a><Header/>
-        <main id="inhoud">{page === 'veel-voorkomende-ciam-attacks' ? <ArticlePage story={ciamAttacksStory} category="Beveiliging"/> : page === '2fa-hoe-dan' ? <ArticlePage story={twoFactorHowStory} category="Praktische gids"/> : page === 'klein-beginnen' ? <ArticlePage story={smallStartStory} category="Aanpak"/> : page === 'eerste-verhaal' ? <ArticlePage story={firstStory}/> : page === 'blog' ? <Blog/> : page === 'mijn-verhaal' ? <MyStory/> : page === 'longread' ?
+        <main id="inhoud">{page === 'veel-voorkomende-ciam-attacks' ? <ArticlePage story={ciamAttacksStory} category="Beveiliging" linkHeadings/> : page === '2fa-hoe-dan' ? <ArticlePage story={twoFactorHowStory} category="Praktische gids"/> : page === 'klein-beginnen' ? <ArticlePage story={smallStartStory} category="Aanpak"/> : page === 'eerste-verhaal' ? <ArticlePage story={firstStory}/> : page === 'blog' ? <Blog/> : page === 'mijn-verhaal' ? <MyStory/> : page === 'longread' ?
             <Longread/> : <Home/>}</main>
         {!isHome && !['veel-voorkomende-ciam-attacks', '2fa-hoe-dan', 'eerste-verhaal', 'klein-beginnen'].includes(page) && <footer><a className="brand" href="./index.html">{profile.name}.</a><p>Met aandacht gemaakt.
             © {new Date().getFullYear()}</p><a href="#inhoud">Terug naar boven ↑</a></footer>}</>
