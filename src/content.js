@@ -16,6 +16,7 @@ export const photos = {
     approach: ['./images/decorations/44C6AB17-9F09-4D34-9B3D-6D476CF471F3_1_105_c.jpeg', 'Marc Enschede bij een klimwand'],
     vision: ['./images/decorations/6436D8E4-DF4D-4FCC-9D75-0BFAD7F99169_1_201_a.jpeg', 'Een CIAM-workshop met uitleg aan een scherm'],
     twoFactorHow: ['./images/decorations/D691F81F-DDC1-457F-95B7-7D216CC78926_1_105_c.jpeg', 'Marc Enschede glimlachend in een donkerblauw colbert buiten'],
+    ciamAttacks: ['./images/decorations/D13374A8-6BB8-45D4-9268-22A024CA70E1_1_105_c.jpeg', 'Man met een jas over zijn schouder, buiten tussen het groen'],
     smallStart: ['./images/decorations/1FA6BC38-1057-410C-ABAF-D7D4CB5EBE6E_1_105_c.jpeg', 'Marc Enschede met zijn jas over zijn schouder voor een gebouw'],
     work: ['photo-1499750310107-5fef28a66643', 'Notitieboek en koffie op een werktafel'],
     blog: ['photo-1445394761341-4773ffeb5f07', 'Een opengeslagen notitieboek'],

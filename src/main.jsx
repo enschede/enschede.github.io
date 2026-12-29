@@ -7,6 +7,7 @@ import ReactionsBlock from './components/ReactionsBlock';
 import firstStory from './articles/architectuur-voor-selfservice-portalen.json';
 import smallStartStory from './articles/klein-beginnen.json';
 import twoFactorHowStory from './articles/2fa-hoe-dan.json';
+import ciamAttacksStory from './articles/veel-voorkomende-ciam-attacks.json';
 
 const page = location.pathname.split('/').pop().replace('.html', '') || 'index';
 const isHome = page === 'index';
@@ -162,6 +163,7 @@ function Home() {
             <div className="section-heading">
                 <div><h2>Even de tijd om <em>te lezen.</em></h2></div>
                 <TextLink href="./blog.html">Naar het blog</TextLink></div>
+            <StoryCard story={ciamAttacksStory} href="./veel-voorkomende-ciam-attacks.html" category="Beveiliging" photo="ciamAttacks"/>
             <StoryCard story={twoFactorHowStory} href="./2fa-hoe-dan.html" category="Praktische gids" photo="twoFactorHow"/>
         <StoryCard/>
         <StoryCard story={smallStartStory} href="./klein-beginnen.html" category="Aanpak" photo="smallStart"/></section>
@@ -214,6 +216,7 @@ function Blog() {
         <Label number="Blog">Blogjes & gedachten</Label>
         <h1>Een moment om te lezen.</h1>
         <p className="intro">Ideeën, observaties en blogjes over CIAM, architectuur en de waarde voor je organisatie.</p>
+        <StoryCard story={ciamAttacksStory} href="./veel-voorkomende-ciam-attacks.html" category="Beveiliging" photo="ciamAttacks"/>
         <StoryCard story={twoFactorHowStory} href="./2fa-hoe-dan.html" category="Praktische gids" photo="twoFactorHow"/>
         <StoryCard/>
         <StoryCard story={smallStartStory} href="./klein-beginnen.html" category="Aanpak" photo="smallStart"/>
@@ -249,6 +252,19 @@ function ArticleListItem({item}) {
     </>;
 }
 
+function ArticleTable({block}) {
+    return <div className="whitepaper-table-scroll" role="region" aria-label={block.caption} tabIndex={0}>
+        <table className="whitepaper-table">
+            <caption>{block.caption}</caption>
+            <thead><tr>{block.headers.map((header, index) => <th scope="col" key={index}><ArticleText text={header}/></th>)}</tr></thead>
+            <tbody>{block.rows.map((row, index) => <tr key={index}>
+                <th scope="row"><ArticleText text={row[0]}/></th>
+                {row.slice(1).map((cell, cellIndex) => <td key={cellIndex}><ArticleText text={cell}/></td>)}
+            </tr>)}</tbody>
+        </table>
+    </div>;
+}
+
 function ArticlePage({story, category = 'Whitepaper'}) {
     return <><article className="subpage whitepaper">
         <a className="text-link" href="./blog.html">← Alle blogjes</a>
@@ -267,6 +283,7 @@ function ArticlePage({story, category = 'Whitepaper'}) {
                     if (block.type === 'h2') return <h2 id={block.id} key={index}>{block.text}</h2>;
                     if (block.type === 'h3') return <h3 key={index}>{block.text}</h3>;
                     if (block.type === 'image') return <ArticleImage image={block} key={index}/>;
+                    if (block.type === 'table') return <ArticleTable block={block} key={index}/>;
                     if (block.type === 'code') return <pre key={index} tabIndex={0} aria-label="Codevoorbeeld"><code>{block.text}</code></pre>;
                     if (block.type === 'references') return <ul className="whitepaper-references" key={index}>{block.items.map(item => <li key={item.href}><a href={item.href} target="_blank" rel="noopener noreferrer" aria-label={`${item.text} (opent in een nieuw tabblad)`}>{item.text}</a></li>)}</ul>;
                     if (block.type === 'ordered-list') return <ol key={index}>{block.items.map((item, i) => <li key={i}><ArticleListItem item={item}/></li>)}</ol>;
@@ -342,13 +359,14 @@ function App() {
     }, []);
 
     return <><a className="skip-link" href="#inhoud">Direct naar inhoud</a><Header/>
-        <main id="inhoud">{page === '2fa-hoe-dan' ? <ArticlePage story={twoFactorHowStory} category="Praktische gids"/> : page === 'klein-beginnen' ? <ArticlePage story={smallStartStory} category="Aanpak"/> : page === 'eerste-verhaal' ? <ArticlePage story={firstStory}/> : page === 'blog' ? <Blog/> : page === 'mijn-verhaal' ? <MyStory/> : page === 'longread' ?
+        <main id="inhoud">{page === 'veel-voorkomende-ciam-attacks' ? <ArticlePage story={ciamAttacksStory} category="Beveiliging"/> : page === '2fa-hoe-dan' ? <ArticlePage story={twoFactorHowStory} category="Praktische gids"/> : page === 'klein-beginnen' ? <ArticlePage story={smallStartStory} category="Aanpak"/> : page === 'eerste-verhaal' ? <ArticlePage story={firstStory}/> : page === 'blog' ? <Blog/> : page === 'mijn-verhaal' ? <MyStory/> : page === 'longread' ?
             <Longread/> : <Home/>}</main>
-        {!isHome && !['2fa-hoe-dan', 'eerste-verhaal', 'klein-beginnen'].includes(page) && <footer><a className="brand" href="./index.html">{profile.name}.</a><p>Met aandacht gemaakt.
+        {!isHome && !['veel-voorkomende-ciam-attacks', '2fa-hoe-dan', 'eerste-verhaal', 'klein-beginnen'].includes(page) && <footer><a className="brand" href="./index.html">{profile.name}.</a><p>Met aandacht gemaakt.
             © {new Date().getFullYear()}</p><a href="#inhoud">Terug naar boven ↑</a></footer>}</>
 }
 
 document.title = `${({
+    'veel-voorkomende-ciam-attacks': ciamAttacksStory.title,
     '2fa-hoe-dan': twoFactorHowStory.title,
     'eerste-verhaal': firstStory.title,
     'klein-beginnen': smallStartStory.title,

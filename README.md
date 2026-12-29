@@ -57,6 +57,8 @@ Het verhaal “Zo begin je een CIAM-project zonder vast te lopen” staat op `kl
 
 Het verhaal “3 stappen om 2FA in te schakelen” staat op `2fa-hoe-dan.html`. Bewerk de tekst in `src/articles/2fa-hoe-dan.json`. Deze artikeldata ondersteunt ook vetgedrukte en cursieve tekst, links, regeleinden en meerdere alinea’s binnen een opsomming. Het oorspronkelijke Markdown-bestand is na de import verwijderd.
 
+Het verhaal “Veel voorkomende CIAM attacks” staat op `veel-voorkomende-ciam-attacks.html`. Bewerk de tekst in `src/articles/veel-voorkomende-ciam-attacks.json`. Het staat ook op de homepage en in het blogoverzicht. Tabellen gebruiken een blok met `type: "table"`, `caption`, `headers` en `rows`; op smalle schermen zijn ze horizontaal schuifbaar.
+
 ## Google Tag Manager
 
-Container `GTM-PRW9RN9N` is toegevoegd aan alle zeven inhoudelijke HTML-pagina’s: het script direct na `<head>` en de noscript-iframe direct na `<body>`. De doorverwijspagina `cv.html` laadt de container via de bestemmingspagina. GTM laadt ook lokaal. Tags en triggers beheer en publiceer je in Google Tag Manager. Controleer na publicatie de verbinding en tags met de Preview-functie (Tag Assistant). Leadinfo staat nog rechtstreeks in de HTML; voeg dezelfde tracker niet ook via GTM toe om dubbele metingen te voorkomen.
+Container `GTM-PRW9RN9N` is toegevoegd aan alle acht inhoudelijke HTML-pagina’s: het script direct na `<head>` en de noscript-iframe direct na `<body>`. De doorverwijspagina `cv.html` laadt de container via de bestemmingspagina. GTM laadt ook lokaal. Tags en triggers beheer en publiceer je in Google Tag Manager. Controleer na publicatie de verbinding en tags met de Preview-functie (Tag Assistant). Leadinfo staat nog rechtstreeks in de HTML; voeg dezelfde tracker niet ook via GTM toe om dubbele metingen te voorkomen.

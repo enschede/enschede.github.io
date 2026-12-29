@@ -291,6 +291,13 @@ footer p, footer > a:last-child { font-size: 11px; color: #bbb; }
 .whitepaper-body li > p { margin-bottom: 12px; }
 .whitepaper-body li > p:last-child { margin-bottom: 0; }
 .whitepaper-body pre { max-width: 100%; overflow-x: auto; background: #202020; color: #f5f5f5; padding: 24px; line-height: 1.7; font-size: 13px; }
+.whitepaper-table-scroll { max-width: 100%; overflow-x: auto; margin: 28px 0; }
+.whitepaper-table-scroll:focus-visible { outline: 3px solid #888; outline-offset: 4px; }
+.whitepaper-table { width: 100%; min-width: 600px; border-collapse: collapse; table-layout: fixed; font-size: 14px; line-height: 1.7; color: #444; }
+.whitepaper-table caption { text-align: left; margin-bottom: 12px; font-size: 13px; color: #626262; }
+.whitepaper-table th, .whitepaper-table td { padding: 16px; border: 1px solid #ddd; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.whitepaper-table thead th { background: #202020; color: #fff; }
+.whitepaper-table tbody tr:nth-child(even) { background: #f5f5f5; }
 .whitepaper-callout { padding: 20px 24px; border-left: 3px solid #333; background: #f3f3f3; }
 .whitepaper-end { border-top: 1px solid #ddd; margin-top: 48px; }
 .whitepaper-end .text-link { margin-left: 20px; }
@@ -307,6 +314,9 @@ footer p, footer > a:last-child { font-size: 11px; color: #bbb; }
     .whitepaper-toc, .whitepaper-end { display: none; }
     .whitepaper-layout { display: block; }
     .whitepaper-body pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #eee; color: #111; }
+    .whitepaper-table-scroll { overflow: visible; }
+    .whitepaper-table { min-width: 0; font-size: 11px; }
+    .whitepaper-table th, .whitepaper-table td { padding: 8px; }
 }
 
 /* Homepage story: text first, then the photo. */

@@ -1,0 +1,779 @@
+{
+  "title": "Veel voorkomende CIAM attacks",
+  "intro": "Je hoeft niet gehackt te worden om een datalek te hebben",
+  "readingMinutes": 14,
+  "toc": [
+    {
+      "text": "1. Credential Stuffing",
+      "id": "credential-stuffing"
+    },
+    {
+      "text": "2. Phishing en Social Engineering",
+      "id": "phishing-en-social-engineering"
+    },
+    {
+      "text": "3. Adversary in the Middle",
+      "id": "adversary-in-the-middle"
+    },
+    {
+      "text": "4. 2FA Fatigue",
+      "id": "2fa-fatigue"
+    },
+    {
+      "text": "5. Fake Account Creation",
+      "id": "fake-account-creation"
+    },
+    {
+      "text": "6. Account Recovery Abuse",
+      "id": "account-recovery-abuse"
+    },
+    {
+      "text": "7. Session Hijacking",
+      "id": "session-hijacking"
+    },
+    {
+      "text": "En dan hebben we nog Account Takeover",
+      "id": "en-dan-hebben-we-nog-account-takeover"
+    },
+    {
+      "text": "Wat lossen we op met 2FA en passkeys?",
+      "id": "wat-lossen-we-op-met-2fa-en-passkeys"
+    },
+    {
+      "text": "Wat betekent dit voor jou als Product Owner?",
+      "id": "wat-betekent-dit-voor-jou-als-product-owner"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "paragraph",
+      "text": "Je hebt een prima beveiligde infrastructuur. Je software is bijgewerkt. Je laat regelmatig penetratietesten uitvoeren. En je hebt zelfs 2FA geïmplementeerd."
+    },
+    {
+      "type": "paragraph",
+      "text": "Toch kan een crimineel bij de gegevens van jouw klanten."
+    },
+    {
+      "type": "paragraph",
+      "text": "Gewoon via de voordeur. Met een geldige gebruikersnaam en een geldig wachtwoord."
+    },
+    {
+      "type": "paragraph",
+      "text": "En soms krijgt hij de sleutel van je klant zelf."
+    },
+    {
+      "type": "paragraph",
+      "text": "Veel organisaties besteden behoorlijk wat geld aan het beveiligen van hun infrastructuur. Firewalls, API gateways, security monitoring en ga zo maar door. Allemaal heel nuttig en noodzakelijk."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar hoe zit het met die voordeur? De plek waar je dagelijks duizenden, misschien wel miljoenen klanten uitnodigt om binnen te komen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Daar speelt jouw CIAM systeem een belangrijke rol. CIAM staat voor Customer Identity and Access Management. Het houdt zich onder andere bezig met het registreren, identificeren en inloggen van jouw klanten."
+    },
+    {
+      "type": "paragraph",
+      "text": "En daarmee is het ook een interessant doelwit voor criminelen."
+    },
+    {
+      "type": "paragraph",
+      "text": "In dit artikel neem ik je mee in zeven veelvoorkomende vormen van aanvallen. Wat proberen criminelen te bereiken, hoe werkt zo'n aanval en wat kun je er als Product Owner aan doen?"
+    },
+    {
+      "type": "h2",
+      "text": "1. Credential Stuffing",
+      "id": "credential-stuffing"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "Een datalek bij een ander bedrijf wordt ineens jouw probleem."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoeveel verschillende wachtwoorden heb jij?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Als je een passwordmanager gebruikt, heb je waarschijnlijk voor iedere website een ander wachtwoord. Maar er zijn nog steeds heel veel mensen die een beperkt aantal wachtwoorden gebruiken. Of zelfs overal hetzelfde wachtwoord."
+    },
+    {
+      "type": "paragraph",
+      "text": "En daar maken criminelen dankbaar gebruik van."
+    },
+    {
+      "type": "paragraph",
+      "text": "Stel dat bij een webshop de inloggegevens van een miljoen klanten op straat komen te liggen. Dan is het voor een crimineel interessant om te kijken hoeveel van die klanten met dezelfde combinatie van gebruikersnaam en wachtwoord ook bij jouw organisatie kunnen inloggen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat noemen we Credential Stuffing."
+    },
+    {
+      "type": "paragraph",
+      "text": "De crimineel hoeft jouw beveiliging helemaal niet te kraken. Hij beschikt al over de juiste inloggegevens."
+    },
+    {
+      "type": "paragraph",
+      "text": "Een veelgebruikte term in dit verband is ook Brute Force. Het verschil is dat bij Brute Force de crimineel het wachtwoord probeert te raden. Bij Credential Stuffing beschikt hij al over combinaties van gebruikersnamen en wachtwoorden die ergens anders geldig waren."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Het verplicht stellen van complexe wachtwoorden gaat je hier maar beperkt helpen. Ook een wachtwoord van 25 tekens met hoofdletters, cijfers en bijzondere tekens kan bij een andere organisatie uitlekken."
+    },
+    {
+      "type": "paragraph",
+      "text": "Veel CIAM systemen kunnen controleren of een wachtwoord voorkomt in bekende datalekken. Ook kunnen ze afwijkende inlogpatronen herkennen en geautomatiseerde inlogpogingen beperken."
+    },
+    {
+      "type": "paragraph",
+      "text": "Met 2FA maak je het de crimineel een stuk moeilijker. Hij heeft dan immers meer nodig dan alleen het wachtwoord."
+    },
+    {
+      "type": "paragraph",
+      "text": "En met passkeys kun je het probleem van hergebruikte wachtwoorden voor die manier van inloggen helemaal wegnemen."
+    },
+    {
+      "type": "h2",
+      "text": "2. Phishing en Social Engineering",
+      "id": "phishing-en-social-engineering"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "Je klant geeft zelf de sleutel van zijn account weg."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Je kent ze wel. De mailtjes waarin staat dat je pakketje niet bezorgd kan worden. Dat je bankpas vervangen moet worden. Of dat je abonnement binnenkort wordt geblokkeerd."
+    },
+    {
+      "type": "paragraph",
+      "text": "Vroeger kon je die mailtjes nog wel eens herkennen aan het gebrekkige Nederlands. Die tijd hebben we inmiddels grotendeels achter ons gelaten."
+    },
+    {
+      "type": "paragraph",
+      "text": "De mail ziet er professioneel uit. Het logo klopt. De tekst klopt. En als je op het linkje klikt, kom je op een website die verdacht veel lijkt op de website die je gewend bent."
+    },
+    {
+      "type": "paragraph",
+      "text": "Je logt in."
+    },
+    {
+      "type": "paragraph",
+      "text": "En daarmee heb je zojuist je gebruikersnaam en wachtwoord aan een crimineel gegeven."
+    },
+    {
+      "type": "paragraph",
+      "text": "Phishing is een vorm van Social Engineering. Daarbij maakt een crimineel gebruik van het vertrouwen, de behulpzaamheid, de nieuwsgierigheid of de angst van mensen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat kan overigens ook gewoon telefonisch. Bijvoorbeeld door iemand die zich voordoet als medewerker van jouw bank."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Natuurlijk kun je je klanten regelmatig waarschuwen voor phishing. Dat moet je vooral blijven doen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar hoeveel verantwoordelijkheid kun je bij je klant neerleggen? Zeker als het voor die klant steeds moeilijker wordt om echt van nep te onderscheiden."
+    },
+    {
+      "type": "paragraph",
+      "text": "Met passkeys kun je een belangrijke stap zetten. Een passkey is gekoppeld aan het domein waarvoor deze is aangemaakt. Een nagemaakte website op een ander domein kan die passkey niet zomaar gebruiken."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ook kan jouw CIAM systeem beoordelen of een inlogpoging afwijkt van wat je van die klant gewend bent. Bijvoorbeeld doordat iemand ineens vanaf een onbekend apparaat en vanuit een ongebruikelijke locatie inlogt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat kan aanleiding zijn om de klant om een aanvullende verificatie te vragen."
+    },
+    {
+      "type": "h2",
+      "text": "3. Adversary in the Middle",
+      "id": "adversary-in-the-middle"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "Maar we hadden toch 2FA?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Veel organisaties hebben de afgelopen jaren behoorlijk geïnvesteerd in 2FA. En terecht."
+    },
+    {
+      "type": "paragraph",
+      "text": "De klant vult zijn gebruikersnaam en wachtwoord in. Vervolgens ontvangt hij een code per sms of haalt hij een code uit zijn authenticator app."
+    },
+    {
+      "type": "paragraph",
+      "text": "Een crimineel die alleen over het wachtwoord beschikt, kan daarmee niet meer inloggen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Helaas hebben criminelen daar ook iets op bedacht."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bij een Adversary in the Middle aanval, kortweg AiTM, bevindt de crimineel zich als tussenpersoon tussen jouw klant en jouw website."
+    },
+    {
+      "type": "paragraph",
+      "text": "De klant denkt dat hij met jouw website communiceert. In werkelijkheid verloopt de communicatie via de crimineel, die de informatie doorgeeft aan de echte website."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jouw website vraagt om een gebruikersnaam en wachtwoord. De klant vult deze in."
+    },
+    {
+      "type": "paragraph",
+      "text": "Jouw website vraagt vervolgens om een verificatiecode. De klant vult ook deze in."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alles klopt. Vanuit jouw CIAM systeem gezien heeft de klant zich succesvol geauthenticeerd. Inclusief 2FA."
+    },
+    {
+      "type": "paragraph",
+      "text": "De crimineel kan daarbij toegang krijgen tot de ingelogde sessie."
+    },
+    {
+      "type": "paragraph",
+      "text": "En dat is precies waar hij op uit was."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dit is een van de redenen waarom ik zo enthousiast ben over passkeys."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bij veel traditionele vormen van 2FA kan de klant de verificatiecode, al dan niet bewust, aan iemand anders doorgeven."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bij passkeys is de authenticatie cryptografisch gekoppeld aan de website waarvoor de passkey is aangemaakt. Daarmee bieden ze bescherming tegen deze vorm van phishing."
+    },
+    {
+      "type": "paragraph",
+      "text": "Daarnaast blijft het belangrijk om de sessie na het inloggen te beveiligen en afwijkend gedrag te herkennen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Want hoe betrouwbaar het inloggen ook is, de klant gaat daarna nog van alles doen."
+    },
+    {
+      "type": "h2",
+      "text": "4. 2FA Fatigue",
+      "id": "2fa-fatigue"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "Hoe vaak druk jij op annuleren voordat je op akkoord drukt?"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Sommige vormen van 2FA werken met een pushbericht op je telefoon."
+    },
+    {
+      "type": "paragraph",
+      "text": "Je probeert in te loggen en krijgt op je telefoon de vraag of jij het inderdaad bent die probeert in te loggen. Je drukt op akkoord en je kunt aan de slag."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lekker makkelijk."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar stel dat een crimineel jouw gebruikersnaam en wachtwoord heeft bemachtigd. Hij probeert in te loggen en jij krijgt een bericht op je telefoon."
+    },
+    {
+      "type": "paragraph",
+      "text": "Je drukt op annuleren."
+    },
+    {
+      "type": "paragraph",
+      "text": "Even later krijg je weer een bericht. En nog eentje. En nog eentje."
+    },
+    {
+      "type": "paragraph",
+      "text": "Op een gegeven moment ben je er wel klaar mee. Je bent druk, zit in een vergadering of wilt gewoon slapen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Je drukt op akkoord. In de hoop dat je dan van die vervelende meldingen af bent."
+    },
+    {
+      "type": "paragraph",
+      "text": "En dat ben je waarschijnlijk ook."
+    },
+    {
+      "type": "paragraph",
+      "text": "We noemen dit 2FA Fatigue, in de securitywereld meestal aangeduid als MFA Fatigue of MFA Bombing."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Je kunt beginnen met het beperken van het aantal verificatieverzoeken dat een klant binnen een bepaalde tijd ontvangt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ook kun je de klant meer informatie geven over het verzoek. Vanaf welk apparaat wordt geprobeerd in te loggen? En vanaf welke locatie?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Een andere mogelijkheid is Number Matching. Daarbij moet de klant een getal dat op het inlogscherm staat invoeren in zijn authenticator app."
+    },
+    {
+      "type": "paragraph",
+      "text": "Zomaar op akkoord drukken is er dan niet meer bij."
+    },
+    {
+      "type": "paragraph",
+      "text": "En ook hier zijn passkeys een interessant alternatief."
+    },
+    {
+      "type": "h2",
+      "text": "5. Fake Account Creation",
+      "id": "fake-account-creation"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "Marketing is blij. Tienduizend nieuwe klanten in één weekend."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "De campagne is een doorslaand succes. Iedere nieuwe klant krijgt bij registratie een kortingsvoucher van tien euro."
+    },
+    {
+      "type": "paragraph",
+      "text": "In één weekend heb je er tienduizend nieuwe accounts bij."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alleen blijken er onder die tienduizend nieuwe klanten wel erg veel te zitten die uitsluitend geïnteresseerd zijn in die kortingsvoucher."
+    },
+    {
+      "type": "paragraph",
+      "text": "En een deel van die klanten bestaat helemaal niet."
+    },
+    {
+      "type": "paragraph",
+      "text": "Met geautomatiseerde software, ook wel bots genoemd, kunnen criminelen grote aantallen accounts aanmaken."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat kan interessant zijn voor het verzamelen van welkomstkortingen, het misbruiken van gratis proefabonnementen of het frauderen met loyaliteitsprogramma's."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar ook voor het versturen van spam, het plaatsen van neprecensies of het voorbereiden van andere vormen van fraude."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        "Volgens het Customer Identity Trends Report 2025 van Okta werd in 2024 gemiddeld 46% van alle registratiepogingen op het Auth0 platform als aanval aangemerkt. Dat percentage zal per organisatie en branche behoorlijk verschillen. ",
+        {
+          "type": "link",
+          "text": "www.okta.com",
+          "href": "https://www.okta.com/en-gb/newsroom/articles/customer-identity-trends-report-2025--securing-customer-trust-in/?utm_source=chatgpt.com"
+        }
+      ]
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Veel CIAM systemen beschikken over voorzieningen om bots en afwijkende registratiepatronen te herkennen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Daarnaast kun je het bezit van een mailadres of telefoonnummer laten bevestigen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar realiseer je wel dat een geverifieerd mailadres nog niets zegt over de identiteit van de eigenaar."
+    },
+    {
+      "type": "paragraph",
+      "text": "En dan wordt het interessant voor jou als Product Owner."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoe zeker moet je eigenlijk weten wie jouw klant is?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Voor het inschrijven op een nieuwsbrief heb je waarschijnlijk voldoende aan een bevestigd mailadres. Voor het afsluiten van een telefoonabonnement wil je misschien wel wat meer zekerheid."
+    },
+    {
+      "type": "paragraph",
+      "text": "Je kunt die aanvullende zekerheid ook vragen op het moment dat je klant daadwerkelijk een abonnement afsluit."
+    },
+    {
+      "type": "paragraph",
+      "text": "Daarmee voorkom je dat je iedere nieuwe bezoeker bij de registratie al door een uitgebreid identificatieproces stuurt."
+    },
+    {
+      "type": "h2",
+      "text": "6. Account Recovery Abuse",
+      "id": "account-recovery-abuse"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "De voordeur heeft drie sloten. De achterdeur staat op een kier."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Je hebt behoorlijk geïnvesteerd in het beveiligen van je klantlogin. Sterke wachtwoorden, 2FA en misschien zelfs passkeys."
+    },
+    {
+      "type": "paragraph",
+      "text": "En dan krijgt je klant een nieuwe telefoon."
+    },
+    {
+      "type": "paragraph",
+      "text": "De oude is kapot. De authenticator app is niet meer beschikbaar. Het telefoonnummer dat bij jou geregistreerd staat, gebruikt hij al twee jaar niet meer."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoe krijgt deze klant weer toegang tot zijn account?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Gelukkig hebben we daar processen voor bedacht. Wachtwoord vergeten. Telefoonnummer wijzigen. Een nieuwe authenticator app koppelen. Of gewoon even bellen met de klantenservice."
+    },
+    {
+      "type": "paragraph",
+      "text": "Heel klantvriendelijk."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar hoe stel je vast dat de persoon die toegang vraagt tot het account ook daadwerkelijk de eigenaar van dat account is?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Criminelen maken graag misbruik van deze herstelprocessen. Zeker als de controles bij het herstellen van een account minder streng zijn dan bij het normale inloggen."
+    },
+    {
+      "type": "paragraph",
+      "text": "En hoeveel zekerheid geeft het nog als iemand zijn geboortedatum, postcode en huisnummer kan noemen? Zeker als die gegevens bij eerdere datalekken op straat zijn komen te liggen."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Neem het herstellen van een account vanaf het begin mee in je CIAM ontwerp."
+    },
+    {
+      "type": "paragraph",
+      "text": "Denk na over alternatieve authenticatiemethoden, herstelcodes en situaties waarin je de identiteit van een klant opnieuw moet vaststellen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Informeer de klant via bestaande, vertrouwde contactkanalen wanneer belangrijke gegevens worden gewijzigd."
+    },
+    {
+      "type": "paragraph",
+      "text": "En vergeet vooral je klantenservice niet."
+    },
+    {
+      "type": "paragraph",
+      "text": "Als jouw medewerker aan de telefoon met één druk op de knop de 2FA van een klant kan verwijderen, dan is die medewerker een belangrijk onderdeel van jouw beveiliging."
+    },
+    {
+      "type": "paragraph",
+      "text": "Heeft die medewerker ook de middelen om die verantwoordelijkheid te kunnen dragen?"
+    },
+    {
+      "type": "h2",
+      "text": "7. Session Hijacking",
+      "id": "session-hijacking"
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        {
+          "type": "em",
+          "text": "Je hebt je uitstekend gelegitimeerd. Nu neemt iemand anders het van je over."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Stel dat je bij iedere pagina die je op een website bezoekt opnieuw zou moeten inloggen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Daar zou je als klant waarschijnlijk vrij snel genoeg van hebben."
+    },
+    {
+      "type": "paragraph",
+      "text": "Daarom werken websites en apps met sessies. Nadat je succesvol bent ingelogd, krijgt jouw browser of app een digitaal bewijs waarmee hij bij volgende verzoeken kan aantonen dat je al bent ingelogd."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat kan bijvoorbeeld een session cookie zijn."
+    },
+    {
+      "type": "paragraph",
+      "text": "Zolang die sessie geldig is, kun je gebruikmaken van de dienstverlening zonder steeds opnieuw je wachtwoord in te voeren."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar wat gebeurt er als een crimineel dat digitale bewijs in handen krijgt?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bijvoorbeeld door schadelijke software op de computer van de klant of door de eerder beschreven Adversary in the Middle aanval."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dan kan die crimineel onder bepaalde omstandigheden de sessie van de klant overnemen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hij hoeft het wachtwoord niet te kennen. Hij hoeft ook geen 2FA te doorlopen. Dat heeft de klant allemaal al voor hem gedaan."
+    },
+    {
+      "type": "h3",
+      "text": "Wat kun je eraan doen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Een deel van de oplossing zit in het technisch beveiligen van cookies, tokens, browsers en apps."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar er zijn ook keuzes die je als Product Owner moet maken."
+    },
+    {
+      "type": "paragraph",
+      "text": "Hoe lang mag een klant ingelogd blijven? Wanneer beëindig je een sessie? Moet een klant zich opnieuw authenticeren als hij zijn rekeningnummer wijzigt? Of als hij zijn volledige klantdossier wil downloaden?"
+    },
+    {
+      "type": "paragraph",
+      "text": "En kan een klant zelf zien op welke apparaten hij is ingelogd en die sessies beëindigen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hier komt ook het begrip Step Up Authentication om de hoek kijken. Je vraagt de klant om een aanvullende authenticatie op het moment dat hij iets wil doen waarvoor je meer zekerheid nodig hebt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Dat kan een stuk klantvriendelijker zijn dan iedere klant bij ieder bezoek opnieuw door het volledige inlogproces sturen."
+    },
+    {
+      "type": "h2",
+      "text": "En dan hebben we nog Account Takeover",
+      "id": "en-dan-hebben-we-nog-account-takeover"
+    },
+    {
+      "type": "paragraph",
+      "text": "In veel publicaties over dit onderwerp kom je ook de term Account Takeover tegen. Vaak afgekort tot ATO."
+    },
+    {
+      "type": "paragraph",
+      "text": "Account Takeover betekent dat iemand ongeautoriseerd de controle over het account van een ander krijgt."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ik heb deze bewust niet als achtste aanval opgenomen. Het is namelijk vaak het resultaat van een van de eerder beschreven aanvallen."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wat een crimineel vervolgens met dat account kan doen, hangt sterk af van jouw dienstverlening."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bij een webshop kan hij misschien bestellingen plaatsen of spaarpunten verzilveren. Bij een telecomprovider kan hij proberen een nieuw toestel te bestellen. Bij een verzekeraar kan hij toegang krijgen tot zeer persoonlijke informatie."
+    },
+    {
+      "type": "paragraph",
+      "text": "En soms is alleen de informatie in het account al interessant genoeg om ergens anders fraude mee te plegen."
+    },
+    {
+      "type": "h2",
+      "text": "Wat lossen we op met 2FA en passkeys?",
+      "id": "wat-lossen-we-op-met-2fa-en-passkeys"
+    },
+    {
+      "type": "paragraph",
+      "text": "Als je het voorgaande hebt gelezen, zou je misschien denken dat je met het invoeren van passkeys zo'n beetje klaar bent."
+    },
+    {
+      "type": "paragraph",
+      "text": "Was het maar zo eenvoudig."
+    },
+    {
+      "type": "table",
+      "caption": "Bescherming door traditionele 2FA en passkeys",
+      "headers": [
+        "Aanval",
+        "Traditionele 2FA",
+        "Passkeys"
+      ],
+      "rows": [
+        [
+          "Credential Stuffing",
+          "Goede bescherming tegen accountovername",
+          "Zeer goede bescherming bij wachtwoordloos inloggen"
+        ],
+        [
+          "Phishing",
+          "Afhankelijk van de methode",
+          "Zeer goede bescherming tegen phishing van inloggegevens"
+        ],
+        [
+          "Adversary in the Middle",
+          "Beperkte bescherming bij overdraagbare codes",
+          "Zeer goede bescherming tegen deze vorm van phishing"
+        ],
+        [
+          "2FA Fatigue",
+          "Afhankelijk van de methode",
+          "Geen traditionele pushverzoeken nodig"
+        ],
+        [
+          "Fake Account Creation",
+          "Beperkt",
+          "Beperkt"
+        ],
+        [
+          "Account Recovery Abuse",
+          "Afhankelijk van het herstelproces",
+          "Afhankelijk van het herstelproces"
+        ],
+        [
+          "Session Hijacking",
+          "Beperkt",
+          "Beperkt"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Passkeys zijn wat mij betreft een enorme stap vooruit. Zowel voor de veiligheid als voor het gebruiksgemak."
+    },
+    {
+      "type": "paragraph",
+      "text": "Maar als je naast die passkey nog steeds met alleen een wachtwoord kunt inloggen, of via een eenvoudig telefoontje de beveiliging van een account kunt laten verwijderen, dan blijft er werk aan de winkel."
+    },
+    {
+      "type": "h2",
+      "text": "Wat betekent dit voor jou als Product Owner?",
+      "id": "wat-betekent-dit-voor-jou-als-product-owner"
+    },
+    {
+      "type": "paragraph",
+      "text": "Je kunt natuurlijk besluiten om iedere klant bij iedere inlogpoging door een uitgebreide beveiligingsprocedure te sturen."
+    },
+    {
+      "type": "paragraph",
+      "text": "De vraag is hoeveel klanten je daarna nog overhoudt."
+    },
+    {
+      "type": "paragraph",
+      "text": "De beveiliging die je nodig hebt voor het bekijken van het saldo op een spaarrekening is waarschijnlijk anders dan die voor het bekijken van de bezorgstatus van een pakketje."
+    },
+    {
+      "type": "paragraph",
+      "text": "En zelfs binnen één klantportaal kunnen de verschillen groot zijn."
+    },
+    {
+      "type": "paragraph",
+      "text": "Voor het bekijken van mijn energieverbruik mag je mij best een tijdje ingelogd houden. Maar als iemand het rekeningnummer wil wijzigen waarop mijn energieleverancier jaarlijks een bedrag terugstort, dan vind ik het helemaal niet zo gek als je nog even controleert of ik het wel ben."
+    },
+    {
+      "type": "paragraph",
+      "text": "Daarom begin ik bij het ontwerpen van een CIAM oplossing graag bij de dienstverlening."
+    },
+    {
+      "type": "paragraph",
+      "text": "Wat kan jouw klant allemaal doen? Welke informatie kan hij inzien? Welke gegevens kan hij wijzigen? Wat heeft een crimineel eraan als hij toegang krijgt tot dat account? En wat is de mogelijke schade voor jouw klant en jouw organisatie?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pas als je dat weet, kun je bepalen welke beveiligingsmaatregelen op welk moment nodig zijn."
+    },
+    {
+      "type": "paragraph",
+      "text": [
+        "Dat is ook een belangrijk onderdeel van mijn aanpak ",
+        {
+          "type": "link",
+          "text": "CIAM in 4 stappen",
+          "href": "https://worldofciam.nl/#visie"
+        },
+        ". Eerst begrijpen hoe jouw dienstverlening en klantprocessen in elkaar zitten. Vervolgens de risico's in kaart brengen en bewuste keuzes maken. Daarna het ontwerp en de realisatie."
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "En vergeet daarbij niet te meten. Hoeveel verdachte inlogpogingen zie je? Hoeveel accounts worden daadwerkelijk overgenomen? Hoeveel klanten haken af? En hoeveel klanten bellen omdat ze niet meer bij hun account kunnen?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Die laatste twee cijfers vind ik minstens zo interessant."
+    },
+    {
+      "type": "paragraph",
+      "text": "Want een CIAM systeem waarmee niemand meer kan inloggen, is waarschijnlijk behoorlijk veilig."
+    },
+    {
+      "type": "paragraph",
+      "text": "Alleen heb je er zo verrekte weinig aan."
+    }
+  ]
+}
